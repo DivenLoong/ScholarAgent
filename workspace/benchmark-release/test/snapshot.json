@@ -1,0 +1,1534 @@
+{
+  "split": "test",
+  "documents": [
+    {
+      "file": "papers/1711.11118v1.pdf",
+      "sha256": "a96a1c69d7329cb9c76fefc28c14123e1acc9e1048735b079b2ee9d122b13d3f",
+      "source": "https://arxiv.org/pdf/1711.11118v1",
+      "family": "1711.11118",
+      "title": "Multimodal Attribute Extraction"
+    },
+    {
+      "file": "papers/1911.04128v1.pdf",
+      "sha256": "12231fd3c324a8387e338210e83977f1c0d50582a2d3c59a71540ae7dd72b1e9",
+      "source": "https://arxiv.org/pdf/1911.04128v1",
+      "family": "1911.04128",
+      "title": "A hybrid text normalization system using multi-head self-attention for mandarin"
+    },
+    {
+      "file": "papers/1809.03695v1.pdf",
+      "sha256": "a92243464bc00d6ef5649a144926db16e87ca157bb234a352207d1ded41782ca",
+      "source": "https://arxiv.org/pdf/1809.03695v1",
+      "family": "1809.03695",
+      "title": "Evaluating Multimodal Representations on Sentence Similarity: vSTS, Visual Semantic Textual Similarity Dataset"
+    },
+    {
+      "file": "papers/1709.04491v1.pdf",
+      "sha256": "c0c250fab4cd8900599ac1bb399a008d5a0a4b2261201d1f7247820419e6afdc",
+      "source": "https://arxiv.org/pdf/1709.04491v1",
+      "family": "1709.04491",
+      "title": "Method for Aspect-Based Sentiment Annotation Using Rhetorical Analysis"
+    },
+    {
+      "file": "papers/1911.05652v1.pdf",
+      "sha256": "32e6c8f61b11a412a246742cd11de1f6a60a6e331f53e3ac42f1ac6ef5fd12e0",
+      "source": "https://arxiv.org/pdf/1911.05652v1",
+      "family": "1911.05652",
+      "title": "Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns"
+    },
+    {
+      "file": "papers/1908.10461v1.pdf",
+      "sha256": "c15596e77bfb09e6bfb3829adbe54611936c8a657ae302b9212d656cbfdb77b7",
+      "source": "https://arxiv.org/pdf/1908.10461v1",
+      "family": "1908.10461",
+      "title": "A survey of cross-lingual features for zero-shot cross-lingual semantic parsing"
+    },
+    {
+      "file": "papers/1906.05506v1.pdf",
+      "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+      "source": "https://arxiv.org/pdf/1906.05506v1",
+      "family": "1906.05506",
+      "title": "Character n-gram Embeddings to Improve RNN Language Models"
+    },
+    {
+      "file": "papers/2001.11316v1.pdf",
+      "sha256": "3553bcfd3735e5bf812193594984aa8d1428cee5e12d11d69cdd51eb2b35d225",
+      "source": "https://arxiv.org/pdf/2001.11316v1",
+      "family": "2001.11316",
+      "title": "Adversarial Training for Aspect-Based Sentiment Analysis with BERT"
+    },
+    {
+      "file": "papers/1710.11027v1.pdf",
+      "sha256": "a905c2fbf951d1d3afb8b644f04dcf1130c60d948b3aee6a93b568d6e1c6e3fd",
+      "source": "https://arxiv.org/pdf/1710.11027v1",
+      "family": "1710.11027",
+      "title": "Named Entity Recognition in Twitter using Images and Text"
+    },
+    {
+      "file": "papers/1805.04558v1.pdf",
+      "sha256": "01ded43699c37b56c620f51020456c9a65f4fa69ced0997676eb5488aadd989c",
+      "source": "https://arxiv.org/pdf/1805.04558v1",
+      "family": "1805.04558",
+      "title": "NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake"
+    },
+    {
+      "file": "papers/1809.08899v1.pdf",
+      "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+      "source": "https://arxiv.org/pdf/1809.08899v1",
+      "family": "1809.08899",
+      "title": "Neural network approach to classifying alarming student responses to online assessment"
+    },
+    {
+      "file": "papers/1901.05389v1.pdf",
+      "sha256": "0615d0e9f9c9d48659a5d78bc2f44934e35c54a36125c9816faab48c1c7ef3f6",
+      "source": "https://arxiv.org/pdf/1901.05389v1",
+      "family": "1901.05389",
+      "title": "Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter"
+    },
+    {
+      "file": "papers/1909.07873v1.pdf",
+      "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+      "source": "https://arxiv.org/pdf/1909.07873v1",
+      "family": "1909.07873",
+      "title": "Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model"
+    },
+    {
+      "file": "papers/2003.11687v1.pdf",
+      "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+      "source": "https://arxiv.org/pdf/2003.11687v1",
+      "family": "2003.11687",
+      "title": "Common-Knowledge Concept Recognition for SEVA"
+    },
+    {
+      "file": "papers/2003.07459v1.pdf",
+      "sha256": "10fd6327f7e806b224dae06c64d32faa86fbd180a9b478d1a62aa2887053ebf1",
+      "source": "https://arxiv.org/pdf/2003.07459v1",
+      "family": "2003.07459",
+      "title": "Offensive Language Identification in Greek"
+    },
+    {
+      "file": "papers/1803.08419v1.pdf",
+      "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+      "source": "https://arxiv.org/pdf/1803.08419v1",
+      "family": "1803.08419",
+      "title": "The Rapidly Changing Landscape of Conversational Agents"
+    },
+    {
+      "file": "papers/2002.00175v1.pdf",
+      "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+      "source": "https://arxiv.org/pdf/2002.00175v1",
+      "family": "2002.00175",
+      "title": "UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning"
+    },
+    {
+      "file": "papers/1805.04833v1.pdf",
+      "sha256": "1fd434bb70a2b9149bc79e6ecfe9a87e087a1a0e50c02082a1c18856eabba2f0",
+      "source": "https://arxiv.org/pdf/1805.04833v1",
+      "family": "1805.04833",
+      "title": "Hierarchical Neural Story Generation"
+    },
+    {
+      "file": "papers/1605.05156v1.pdf",
+      "sha256": "868e74426b9f5f99165f5d7f6ee19748675024c7f18481d3c607b724a3eb6cef",
+      "source": "https://arxiv.org/pdf/1605.05156v1",
+      "family": "1605.05156",
+      "title": "Tweet Acts: A Speech Act Classifier for Twitter"
+    },
+    {
+      "file": "papers/1708.01065v1.pdf",
+      "sha256": "750a6f5d5a30553a0f9aec6d550fdcfa999377b1a155201df88bb86cc3d10722",
+      "source": "https://arxiv.org/pdf/1708.01065v1",
+      "family": "1708.01065",
+      "title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset"
+    },
+    {
+      "file": "papers/1911.01214v1.pdf",
+      "sha256": "296f8c8d467d12902656427edf08ad5031d2c22548b82dcd8f7938235c516b19",
+      "source": "https://arxiv.org/pdf/1911.01214v1",
+      "family": "1911.01214",
+      "title": "A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking"
+    },
+    {
+      "file": "papers/2004.02334v1.pdf",
+      "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+      "source": "https://arxiv.org/pdf/2004.02334v1",
+      "family": "2004.02334",
+      "title": "Neural Machine Translation with Imbalanced Classes"
+    },
+    {
+      "file": "papers/1906.11085v1.pdf",
+      "sha256": "0a12dcfd5aa9f030433eddd9985b9853a1974487c2f5272c5feb1c7065937073",
+      "source": "https://arxiv.org/pdf/1906.11085v1",
+      "family": "1906.11085",
+      "title": "Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding"
+    },
+    {
+      "file": "papers/1801.05617v1.pdf",
+      "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+      "source": "https://arxiv.org/pdf/1801.05617v1",
+      "family": "1801.05617",
+      "title": "Automatic Detection of Cyberbullying in Social Media Text"
+    },
+    {
+      "file": "papers/1701.03578v1.pdf",
+      "sha256": "2570924a56f511bbce18f0a7363b1cc73e5a7b921ceebb64fdb8e2f99356f25b",
+      "source": "https://arxiv.org/pdf/1701.03578v1",
+      "family": "1701.03578",
+      "title": "Efficient Transfer Learning Schemes for Personalized Language Modeling using Recurrent Neural Network"
+    },
+    {
+      "file": "papers/1611.06322v1.pdf",
+      "sha256": "8e127571bd37841c9cea4556d1a7b47ee9b8802e04abb45dae60036df5415931",
+      "source": "https://arxiv.org/pdf/1611.06322v1",
+      "family": "1611.06322",
+      "title": "Spotting Rumors via Novelty Detection"
+    },
+    {
+      "file": "papers/1909.09070v1.pdf",
+      "sha256": "91c76ce45ecf37e132ff8dfe0fda7a2e6cdedef4a5db413bbbfc5bf2dc40e96d",
+      "source": "https://arxiv.org/pdf/1909.09070v1",
+      "family": "1909.09070",
+      "title": "Look, Read and Enrich - Learning from Scientific Figures and their Captions"
+    }
+  ],
+  "questions": [
+    {
+      "id": "f92c344e9b1a9867",
+      "question": "For the paper \"The Rapidly Changing Landscape of Conversational Agents\": What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?",
+      "kind": "synthesis",
+      "answer_points": [
+        "perplexity and BLEU score are not good enough and correlate very weakly with human judgments; word-overlap metrics like BLEU simply require too many ground-truth responses to find a significant match for a reasonable response due to the high diversity of dialogue responses; metrics that are embedding-based consist of basic averages of vectors obtained through distributional semantics and so they are also insufficiently complex for modeling sentence-level compositionality"
+      ],
+      "evidence": [
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 12,
+          "anchor": "in the modern conversation agents, evaluating such models has become even more"
+        },
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 12,
+          "anchor": "hold the most promise for the future. It is because word-overlap"
+        }
+      ]
+    },
+    {
+      "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Evaluating Multimodal Representations on Sentence Similarity: vSTS, Visual Semantic Textual Similarity Dataset\": What is the source of the images and textual captions? For the paper \"Spotting Rumors via Novelty Detection\": How do they define rumors?",
+      "answer_points": [
+        "First paper: PASCAL VOC-2008 dataset; 8k-Flicker",
+        "Second paper: the presence of information unconfirmed by the official media is construed as an indication of being a rumour. "
+      ],
+      "evidence": [
+        {
+          "sha256": "a92243464bc00d6ef5649a144926db16e87ca157bb234a352207d1ded41782ca",
+          "page": 2,
+          "anchor": "systems. In total, we obtained 374 pairs (out of 750 in the"
+        },
+        {
+          "sha256": "a92243464bc00d6ef5649a144926db16e87ca157bb234a352207d1ded41782ca",
+          "page": 2,
+          "anchor": "dataset, which is a subset of 8k-picture of Flickr. 8k-Flicker"
+        },
+        {
+          "sha256": "8e127571bd37841c9cea4556d1a7b47ee9b8802e04abb45dae60036df5415931",
+          "page": 3,
+          "anchor": "in the majority of cases, news wires lead social media for reporting"
+        }
+      ]
+    },
+    {
+      "id": "07d98dfa88944abd",
+      "question": "For the paper \"Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model\": Are all generated examples semantics-preserving perturbations to the original text?",
+      "kind": "synthesis",
+      "answer_points": [
+        "While the models aim to generate examples which preserve the semantics of the text with minimal perturbations, the Random model randomly replaces a character, which may not preserve the semantics. "
+      ],
+      "evidence": [
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 3,
+          "anchor": "proposed a black-box targeted attack using a population- based optimization via"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 4,
+          "anchor": "Let us consider a target model T and (x, l) refers to"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 4,
+          "anchor": "We implement both the substitute network training and adversarial example generation using"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 8,
+          "anchor": "The primary purpose of pretraining AEG is to enable our hybrid encoder"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 9,
+          "anchor": "constraints required for generating adversarial examples. Since our model operates at word"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 10,
+          "anchor": "we train a deep matching model that can represent the degree of"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 10,
+          "anchor": "Since our model functions at both character and word level, we compute"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "summarizes the data and models used in our experiments. We compare our"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "Random: We randomly select a word in the text and introduce some"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "NMT-BT: We generate paraphrases of the sentences of the text using"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "A scoring function is used to determine the important tokens to change"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "No-RL: We use our pretrained model without the reinforcement learning objective"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 2,
+          "anchor": "settings of the adversary, there are other works that have designed attacks"
+        }
+      ]
+    },
+    {
+      "id": "c5221bb28e58a4f1",
+      "question": "For the paper \"Look, Read and Enrich - Learning from Scientific Figures and their Captions\": Is the data specific to a domain?",
+      "kind": "fact",
+      "answer_points": [
+        "no"
+      ],
+      "evidence": [
+        {
+          "sha256": "91c76ce45ecf37e132ff8dfe0fda7a2e6cdedef4a5db413bbbfc5bf2dc40e96d",
+          "page": 3,
+          "anchor": "dataset as one of the corpora on which to train Vecsigrafo. As"
+        }
+      ]
+    },
+    {
+      "id": "39d20b396f12f043",
+      "question": "For the paper \"Multimodal Attribute Extraction\": How many of the attribute-value pairs are found in images?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "90829d5fde4f5f0f",
+      "question": "For the paper \"Method for Aspect-Based Sentiment Annotation Using Rhetorical Analysis\": what was the baseline?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "64f7337970e8d198",
+      "question": "For the paper \"The Rapidly Changing Landscape of Conversational Agents\": What type of statistical models were used initially?",
+      "kind": "synthesis",
+      "answer_points": [
+        "semi-continuous HMMs"
+      ],
+      "evidence": [
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 4,
+          "anchor": "The speech recognition was done using n-gram statistical model which is"
+        },
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 4,
+          "anchor": "After this they tried to increase the performance of the system (Raux"
+        }
+      ]
+    },
+    {
+      "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Named Entity Recognition in Twitter using Images and Text\": Does this model perform better than the state of the art? For the paper \"A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\": what domains are present in the corpus?",
+      "answer_points": [
+        "First paper: no",
+        "Second paper: corpus covers multiple domains, including discussion blogs, news, and social media"
+      ],
+      "evidence": [
+        {
+          "sha256": "a905c2fbf951d1d3afb8b644f04dcf1130c60d948b3aee6a93b568d6e1c6e3fd",
+          "page": 7,
+          "anchor": "In this paper we presented a novel architecture for NER that expands"
+        },
+        {
+          "sha256": "296f8c8d467d12902656427edf08ad5031d2c22548b82dcd8f7938235c516b19",
+          "page": 2,
+          "anchor": "levels and with the stance of the evidence with respect to the"
+        }
+      ]
+    },
+    {
+      "id": "2abcff4fdedf9b17",
+      "question": "For the paper \"Common-Knowledge Concept Recognition for SEVA\": Are constructed datasets open sourced?",
+      "kind": "fact",
+      "answer_points": [
+        "yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+          "page": 1,
+          "anchor": "SE commonsense comes from years of experience and learning which involves background"
+        }
+      ]
+    },
+    {
+      "id": "73760a45b23b2ec0",
+      "question": "For the paper \"Neural Machine Translation with Imbalanced Classes\": What vocabulary sizes are explored?",
+      "kind": "fact",
+      "answer_points": [
+        "Word 64k, 64k; Word 32k, 32k; BPE 64k, 64k; BPE 16k, 16k; BPE 8k, 8k; BPE 4k, 4k; BPE 2k, 2k; BPE 1k, 1k; Chars De:176; En:172; BPE 32k, 8k; BPE 8k, 32k"
+      ],
+      "evidence": [
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 6,
+          "anchor": "Table 2: BLEU scores from German-English (De-En) and English-German"
+        }
+      ]
+    },
+    {
+      "id": "3dad6b792044018b",
+      "question": "For the paper \"Character n-gram Embeddings to Improve RNN Language Models\": Which word embeddings do they compare against?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "5154f63c50729b8a",
+      "question": "For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": How long is the test dataset for Dutch?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Random 10 percent out of 78381 posts."
+      ],
+      "evidence": [
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 10,
+          "anchor": "The English and Dutch corpus contain 113,698 and 78,387 posts"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 11,
+          "anchor": "Model selection was done using 10-fold cross validation in grid search"
+        }
+      ]
+    },
+    {
+      "id": "538430077b182001",
+      "question": "For the paper \"Adversarial Training for Aspect-Based Sentiment Analysis with BERT\": What aspects are considered?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "800fcd8b08d36c52",
+      "question": "For the paper \"NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake\": why do they think sentiment features do not result in improvement?",
+      "kind": "fact",
+      "answer_points": [
+        "Because sentiment features extracted the same information as other features."
+      ],
+      "evidence": [
+        {
+          "sha256": "01ded43699c37b56c620f51020456c9a65f4fa69ced0997676eb5488aadd989c",
+          "page": 8,
+          "anchor": "shows the performance of our best system (submission 1) when one of"
+        }
+      ]
+    },
+    {
+      "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": What neural network models do they use in their evaluation? For the paper \"Tweet Acts: A Speech Act Classifier for Twitter\": what datasets were used?",
+      "answer_points": [
+        "First paper: CNN ; RNN - LSTM",
+        "Second paper: Twitter data"
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 7,
+          "anchor": "Overall, CNN is first used for extracting image features for encoder part"
+        },
+        {
+          "sha256": "868e74426b9f5f99165f5d7f6ee19748675024c7f18481d3c607b724a3eb6cef",
+          "page": 2,
+          "anchor": "We selected two topics for each of the three topic types described"
+        }
+      ]
+    },
+    {
+      "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\": what crowdsourcing platform did they use? For the paper \"Neural Machine Translation with Imbalanced Classes\": Which languages are explored?",
+      "answer_points": [
+        "First paper: Amazon Mechanical Turk",
+        "Second paper: German (De) and English (En)"
+      ],
+      "evidence": [
+        {
+          "sha256": "296f8c8d467d12902656427edf08ad5031d2c22548b82dcd8f7938235c516b19",
+          "page": 4,
+          "anchor": "to annotate whether an ETS agrees with the claim, refutes it, or"
+        },
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 4,
+          "anchor": "data set for training German (De) and English (En) languages. We use"
+        }
+      ]
+    },
+    {
+      "id": "fa468c31dd0f9095",
+      "question": "For the paper \"Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns\": What are stop words in Shakespeare?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "573b8b1ad919d3fd",
+      "question": "For the paper \"Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model\": Do they manually check all adversarial examples that fooled some model for potential valid examples?",
+      "kind": "fact",
+      "answer_points": [
+        "no"
+      ],
+      "evidence": [
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 12,
+          "anchor": "We also evaluated our model based on human judgments. We conducted an"
+        }
+      ]
+    },
+    {
+      "id": "f1e70b63c45ab0fc",
+      "question": "For the paper \"Multimodal Attribute Extraction\": How many of the attribute-value pairs are found in audio?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "bbc6d0402cae1608",
+      "question": "For the paper \"Multimodal Attribute Extraction\": How many of the attribute-value pairs are found in unstructured text?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "c01a8b42fd27b0a3",
+      "question": "For the paper \"Named Entity Recognition in Twitter using Images and Text\": What features are extracted from images?",
+      "kind": "fact",
+      "answer_points": [
+        "LOC (Building, Suburb, Street, City, Country, Mountain, Highway, Forest, Coast and Map), ORG (Company Logo), PER (Human Face )."
+      ],
+      "evidence": [
+        {
+          "sha256": "a905c2fbf951d1d3afb8b644f04dcf1130c60d948b3aee6a93b568d6e1c6e3fd",
+          "page": 3,
+          "anchor": "Computer Vision (CV): Detecting Objects: Function Description (D.1): given a set"
+        }
+      ]
+    },
+    {
+      "id": "2301424672cb7929",
+      "question": "For the paper \"Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns\": Is Henry VIII reflective of Shakespeare in general?",
+      "kind": "fact",
+      "answer_points": [
+        "no"
+      ],
+      "evidence": [
+        {
+          "sha256": "32e6c8f61b11a412a246742cd11de1f6a60a6e331f53e3ac42f1ac6ef5fd12e0",
+          "page": 9,
+          "anchor": "based and word-based models trained on 17th century English drama yield"
+        }
+      ]
+    },
+    {
+      "id": "f2b8a2ed5916d75c",
+      "question": "For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": What features are used?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Word INLINEFORM0 -gram bag-of-words; Character INLINEFORM0 -gram bag-of-words; Term lists; Subjectivity lexicon features; Topic model features"
+      ],
+      "evidence": [
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "After pre-processing of the corpus, the following feature types were extracted"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "gram bag-of-words: binary features indicating the presence of word unigrams"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "some abstraction from the word level and provide robustness to the spelling"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "Term lists: one binary feature derived for each one out of six"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "Subjectivity lexicon features: positive and negative opinion word ratios, as well as"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 12,
+          "anchor": "Topic model features: by making use of the Gensim topic modelling library"
+        }
+      ]
+    },
+    {
+      "id": "b783ec5cb9ad595d",
+      "question": "For the paper \"Hierarchical Neural Story Generation\": Where are the stories collected from?",
+      "kind": "fact",
+      "answer_points": [
+        "online forum"
+      ],
+      "evidence": [
+        {
+          "sha256": "1fd434bb70a2b9149bc79e6ecfe9a87e087a1a0e50c02082a1c18856eabba2f0",
+          "page": 2,
+          "anchor": "writing prompts from an online forum. Evaluating free form text is challenging"
+        }
+      ]
+    },
+    {
+      "id": "8ddf78dbdc6ac964",
+      "question": "For the paper \"Tweet Acts: A Speech Act Classifier for Twitter\": how many annotators were there?",
+      "kind": "fact",
+      "answer_points": [
+        "three"
+      ],
+      "evidence": [
+        {
+          "sha256": "868e74426b9f5f99165f5d7f6ee19748675024c7f18481d3c607b724a3eb6cef",
+          "page": 2,
+          "anchor": "We selected two topics for each of the three topic types described"
+        }
+      ]
+    },
+    {
+      "id": "2aeabec8a734a6e8",
+      "question": "For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": How long is the training dataset for English?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Random 90 percent out of 113698 posts."
+      ],
+      "evidence": [
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 10,
+          "anchor": "The English and Dutch corpus contain 113,698 and 78,387 posts"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 11,
+          "anchor": "Model selection was done using 10-fold cross validation in grid search"
+        }
+      ]
+    },
+    {
+      "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"A hybrid text normalization system using multi-head self-attention for mandarin\": How do they deal with imbalanced datasets? For the paper \"The Rapidly Changing Landscape of Conversational Agents\": What GAN and RL approaches are used?",
+      "answer_points": [
+        "First paper: data expansion using oversampling; add loss control",
+        "Second paper: the authors proposed using adversarial training for open-domain dialogue generation such that the system is trained to produce sequences that are indistinguishable from human-generated dialogue utterances.; The task is considered as a reinforcement learning problem where two systems get jointly trained: a generative model to produce response sequences, and a discriminator (similar to the human evaluator in the Turing test) that distinguishes between the human-generated dialogues and the machine-generated ones; The generative model defines the policy that generates a response given the dialog history and the discriminative model is a binary classifier that takes a sequence of dialog utterances as inputs and outputs whether the input is generated by the humans or machines."
+      ],
+      "evidence": [
+        {
+          "sha256": "12231fd3c324a8387e338210e83977f1c0d50582a2d3c59a71540ae7dd72b1e9",
+          "page": 4,
+          "anchor": "other method is to add loss control in the model as mentioned"
+        },
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 10,
+          "anchor": "Recently, generative adversarial networks are being explored and how they can be"
+        },
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 11,
+          "anchor": "the authors proposed using adversarial training for open-domain dialogue generation such"
+        },
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 11,
+          "anchor": "The key idea of the system is to encourage the generator to"
+        }
+      ]
+    },
+    {
+      "id": "57ee20f494d8ce3f",
+      "question": "For the paper \"Spotting Rumors via Novelty Detection\": What languages do they evaluate their methods on?",
+      "kind": "fact",
+      "answer_points": [
+        "Mandarin Chinese (see table 3)"
+      ],
+      "evidence": [
+        {
+          "sha256": "8e127571bd37841c9cea4556d1a7b47ee9b8802e04abb45dae60036df5415931",
+          "page": 5,
+          "anchor": "stamp. Table 3 shows a list of example for rumours found in"
+        }
+      ]
+    },
+    {
+      "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake\": what were the evaluation metrics? For the paper \"Hierarchical Neural Story Generation\": Are the stories in the dataset fictional stories?",
+      "answer_points": [
+        "First paper: micro-averaged F-score of the class 1 (intake) and class 2 (possible intake)",
+        "Second paper: no"
+      ],
+      "evidence": [
+        {
+          "sha256": "01ded43699c37b56c620f51020456c9a65f4fa69ced0997676eb5488aadd989c",
+          "page": 3,
+          "anchor": "evaluation metric for this task was micro-averaged F-score of the"
+        },
+        {
+          "sha256": "1fd434bb70a2b9149bc79e6ecfe9a87e087a1a0e50c02082a1c18856eabba2f0",
+          "page": 6,
+          "anchor": "We propose a number of evaluation metrics to quantify the performance of"
+        }
+      ]
+    },
+    {
+      "id": "c0af44ebd7cd8127",
+      "question": "For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": What is the source of the data?",
+      "kind": "fact",
+      "answer_points": [
+        "social networking site ASKfm"
+      ],
+      "evidence": [
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 7,
+          "anchor": "Two corpora were constructed by collecting data from the social networking site"
+        }
+      ]
+    },
+    {
+      "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": What methods are used to build two other Viatnamese datsets? For the paper \"Method for Aspect-Based Sentiment Annotation Using Rhetorical Analysis\": what dataset was used?",
+      "answer_points": [
+        "First paper: Translation and annotation.",
+        "Second paper: SNAP Amazon Dataset ; Bing Liu's dataset"
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 8,
+          "anchor": "We conduct our experiments and do comparisons through three datasets with the"
+        },
+        {
+          "sha256": "c0c250fab4cd8900599ac1bb399a008d5a0a4b2261201d1f7247820419e6afdc",
+          "page": 6,
+          "anchor": "For the Rhetorical Parsing part of our experiment, we used a special"
+        },
+        {
+          "sha256": "c0c250fab4cd8900599ac1bb399a008d5a0a4b2261201d1f7247820419e6afdc",
+          "page": 6,
+          "anchor": "for evaluation. It contains three review datasets of three domains: computers, wireless"
+        }
+      ]
+    },
+    {
+      "id": "1a6156189297b2fe",
+      "question": "For the paper \"Spotting Rumors via Novelty Detection\": What previous methods do they compare against?",
+      "kind": "fact",
+      "answer_points": [
+        "two state-of-the-art early rumour detection baselines Liu et. al (2015) and Yang et. al (2012), which we re-implemented.; Yang et. al (2012), dubbed Yang, because they proposed a feature set for early detection tailored to Sina Weibo and were used as a state-of-the-art baseline before by Liu et. al (2015). The algorithm by Liu et. al (2015), dubbed Liu, is said to operate in real-time and outperformed Yang, when only considering features available on Twitter."
+      ],
+      "evidence": [
+        {
+          "sha256": "8e127571bd37841c9cea4556d1a7b47ee9b8802e04abb45dae60036df5415931",
+          "page": 6,
+          "anchor": "Yang, when only considering features available on Twitter. Both apply various message"
+        }
+      ]
+    },
+    {
+      "id": "b065c2846817f396",
+      "question": "For the paper \"Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\": what is the size of the data collected?",
+      "kind": "fact",
+      "answer_points": [
+        " The dataset contains 19k annotated aspect facets, 45 topics, 6 predefined categories, 450 news document, 180 model summaries. The length limit of the model summary is 100 words (slitted by space). On average, each topic contains 215 pieces of comments and 940 comment sentences. Each news document contains an average of 27 sentences, and each sentence contains an average of 25 words"
+      ],
+      "evidence": [
+        {
+          "sha256": "750a6f5d5a30553a0f9aec6d550fdcfa999377b1a155201df88bb86cc3d10722",
+          "page": 6,
+          "anchor": "Bird”, “Bitcoin Mt. Gox”, etc. All the topics and categories are listed"
+        }
+      ]
+    },
+    {
+      "id": "d5d4504f41986227",
+      "question": "For the paper \"Multimodal Attribute Extraction\": How many of the attribute-value pairs are found in video?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "7f8fc3c7d59aba80",
+      "question": "For the paper \"Named Entity Recognition in Twitter using Images and Text\": Do they evaluate only on English datasets?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "6575ffec1844e6fd",
+      "question": "For the paper \"Common-Knowledge Concept Recognition for SEVA\": What metrics are used for evaluation?",
+      "kind": "fact",
+      "answer_points": [
+        "F1-score"
+      ],
+      "evidence": [
+        {
+          "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+          "page": 3,
+          "anchor": "tuning. The model gives an F1-score of 0.89 for the"
+        }
+      ]
+    },
+    {
+      "id": "c845110efee2f633",
+      "question": "For the paper \"Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns\": How confident is the conclusion about Shakespeare vs Flectcher?",
+      "kind": "fact",
+      "answer_points": [
+        "high reliability"
+      ],
+      "evidence": [
+        {
+          "sha256": "32e6c8f61b11a412a246742cd11de1f6a60a6e331f53e3ac42f1ac6ef5fd12e0",
+          "page": 9,
+          "anchor": "based and word-based models trained on 17th century English drama yield"
+        }
+      ]
+    },
+    {
+      "id": "7e7471bc24970c6f",
+      "question": "For the paper \"Neural network approach to classifying alarming student responses to online assessment\": what neural network models are used?",
+      "kind": "fact",
+      "answer_points": [
+        "GRU, Stacked GRU, Bidirectional GRU, Bidirectional stacked GRU, GRU with attention, Stacked GRU with Attention, Bidirectional GRU with attention, Bidirectional Stacked GRU with Attention, LSTM, Stacked LSTM, Bidirectional LSTM, Bidirectional stacked LSTM, LSTM with attention, Stacked LSTM with Attention, Bidirectional LSTM with attention, Bidirectional Stacked LSTM with Attention"
+      ],
+      "evidence": [
+        {
+          "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+          "page": 7,
+          "anchor": "Table 4. Approximations of the percentage of alerts caught by each model"
+        }
+      ]
+    },
+    {
+      "id": "b012df09fa2a3d6b",
+      "question": "For the paper \"A survey of cross-lingual features for zero-shot cross-lingual semantic parsing\": How big is the Parallel Meaning Bank?",
+      "kind": "fact",
+      "answer_points": [
+        "4405 English sentences, 1173 German sentences, 633 Italian sentences and 583 Dutch sentences"
+      ],
+      "evidence": [
+        {
+          "sha256": "c15596e77bfb09e6bfb3829adbe54611936c8a657ae302b9212d656cbfdb77b7",
+          "page": 3,
+          "anchor": "dataset consists of 4405 English sentences, 1173 German sentences, 633 Italian sentences"
+        }
+      ]
+    },
+    {
+      "id": "04796aaa59eeb217",
+      "question": "For the paper \"Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding\": what boosting techniques were used?",
+      "kind": "fact",
+      "answer_points": [
+        "Light Gradient Boosting Machine (LGBM)"
+      ],
+      "evidence": [
+        {
+          "sha256": "0a12dcfd5aa9f030433eddd9985b9853a1974487c2f5272c5feb1c7065937073",
+          "page": 4,
+          "anchor": "which consists of an implementation of fast gradient boosting on decision trees"
+        }
+      ]
+    },
+    {
+      "id": "4130651509403bec",
+      "question": "For the paper \"Neural network approach to classifying alarming student responses to online assessment\": What type of neural network models are used?",
+      "kind": "fact",
+      "answer_points": [
+        "Recurrent neural network"
+      ],
+      "evidence": [
+        {
+          "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+          "page": 5,
+          "anchor": "The second type of recurrent unit we consider is the LSTM, which"
+        }
+      ]
+    },
+    {
+      "id": "85ab5f773b297bcf",
+      "question": "For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": Do they report the annotation agreement?",
+      "kind": "fact",
+      "answer_points": [
+        "yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 9,
+          "anchor": "The English and Dutch corpora were independently annotated for cyberbullying by trained"
+        }
+      ]
+    },
+    {
+      "id": "3a3c372b6d73995a",
+      "question": "For the paper \"A hybrid text normalization system using multi-head self-attention for mandarin\": Did they collect their own corpus?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "753a187c1dd8d963",
+      "question": "For the paper \"A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\": did they crowdsource annotations?",
+      "kind": "fact",
+      "answer_points": [
+        "yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "296f8c8d467d12902656427edf08ad5031d2c22548b82dcd8f7938235c516b19",
+          "page": 2,
+          "anchor": "levels and with the stance of the evidence with respect to the"
+        }
+      ]
+    },
+    {
+      "id": "c589d83565f528b8",
+      "question": "For the paper \"Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model\": What models are able to be fooled for IMDB sentiment classification task by this approach?",
+      "kind": "synthesis",
+      "answer_points": [
+        "A word-based convolutional neural network (CNN-Word)"
+      ],
+      "evidence": [
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "The dataset contains 50k movie reviews in total which are labeled as"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 12,
+          "anchor": "demonstrates the capability of our model. Without the reinforcement learning objective, the"
+        }
+      ]
+    },
+    {
+      "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": What deep neural network models are used in evaluation? For the paper \"Automatic Detection of Cyberbullying in Social Media Text\": What are their baselines?",
+      "answer_points": [
+        "First paper: encoder-decoder architecture of CNN for encoding and LSTM for decoding",
+        "Second paper: an unoptimised linear-kernel SVM; a keyword-based system that marks posts as positive for cyberbullying if they contain a word from existing vocabulary lists composed by aggressive language and profanity terms"
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 7,
+          "anchor": "Our main goal in this section is to see if Image Captioning"
+        },
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 7,
+          "anchor": "Overall, CNN is first used for extracting image features for encoder part"
+        },
+        {
+          "sha256": "33fd3c0aef5da3e5cb9fc87256094d983ce894a53a82617ca915de63b51beaf9",
+          "page": 11,
+          "anchor": "The optimised models are evaluated against two baseline systems: i) an unoptimised"
+        }
+      ]
+    },
+    {
+      "id": "00db191facf903ce",
+      "question": "For the paper \"Character n-gram Embeddings to Improve RNN Language Models\": What sized character n-grams do they use?",
+      "kind": "fact",
+      "answer_points": [
+        "cahr3-MS-vec; char4-MS-vec; char2-MS-vec"
+      ],
+      "evidence": [
+        {
+          "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+          "page": 5,
+          "anchor": "In the view of perplexity, char3-MS-vec and char4-MS-vec"
+        }
+      ]
+    },
+    {
+      "id": "4e0df856b39055a9",
+      "question": "For the paper \"Multimodal Attribute Extraction\": How many of the attribute-value pairs are found in semi-structured text?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "1fa9b63004015307",
+      "question": "For the paper \"Evaluating Multimodal Representations on Sentence Similarity: vSTS, Visual Semantic Textual Similarity Dataset\": In what language are the captions written in?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "3fafde90eebc1c00",
+      "question": "For the paper \"Method for Aspect-Based Sentiment Annotation Using Rhetorical Analysis\": what was their accuracy result?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\": How is the remotely sensed data annotated? For the paper \"Offensive Language Identification in Greek\": What is the performance of the best model?",
+      "answer_points": [
+        "First paper: The SES score was assigned by architects based on the satellite and Street View images of users' homes.",
+        "Second paper: F1 Macro of 0.89"
+      ],
+      "evidence": [
+        {
+          "sha256": "0615d0e9f9c9d48659a5d78bc2f44934e35c54a36125c9816faab48c1c7ef3f6",
+          "page": 5,
+          "anchor": "a SES score (from 1 to 9) to a sample set of"
+        },
+        {
+          "sha256": "10fd6327f7e806b224dae06c64d32faa86fbd180a9b478d1a62aa2887053ebf1",
+          "page": 5,
+          "anchor": "Table 7: Results for offensive language detection for Deep Learning models with"
+        }
+      ]
+    },
+    {
+      "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Adversarial Training for Aspect-Based Sentiment Analysis with BERT\": What are the modifications made to post-trained BERT? For the paper \"Hierarchical Neural Story Generation\": Which automated evaluation metrics are used?",
+      "answer_points": [
+        "First paper: adversarial examples from BERT embeddings using the gradient of the loss; we feed the perturbed examples to the BERT encoder ",
+        "Second paper: perplexity; prompt ranking accuracy"
+      ],
+      "evidence": [
+        {
+          "sha256": "3553bcfd3735e5bf812193594984aa8d1428cee5e12d11d69cdd51eb2b35d225",
+          "page": 3,
+          "anchor": "gradient of the loss. Then, we feed the perturbed examples to the"
+        },
+        {
+          "sha256": "1fd434bb70a2b9149bc79e6ecfe9a87e087a1a0e50c02082a1c18856eabba2f0",
+          "page": 7,
+          "anchor": "of the story given the various prompts is recorded. We measure the"
+        }
+      ]
+    },
+    {
+      "id": "b3dc9a35e8c3ed7a",
+      "question": "For the paper \"Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\": what does their dataset contain?",
+      "kind": "fact",
+      "answer_points": [
+        "topics; categories; news documents; model summaries;  comments; annotated aspect facets"
+      ],
+      "evidence": [
+        {
+          "sha256": "750a6f5d5a30553a0f9aec6d550fdcfa999377b1a155201df88bb86cc3d10722",
+          "page": 6,
+          "anchor": "Bird”, “Bitcoin Mt. Gox”, etc. All the topics and categories are listed"
+        }
+      ]
+    },
+    {
+      "id": "5db47bbb97282983",
+      "question": "For the paper \"Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model\": What models are able to be fooled for AG's news corpus news categorization task by this approach?",
+      "kind": "fact",
+      "answer_points": [
+        " character-based convolutional model (CNN-Char)"
+      ],
+      "evidence": [
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 11,
+          "anchor": "The news corpus contains titles and descriptions of various news articles along"
+        }
+      ]
+    },
+    {
+      "id": "b02a6f59270b8c55",
+      "question": "For the paper \"A hybrid text normalization system using multi-head self-attention for mandarin\": What news sources did they get the dataset from?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "3319d56556ae1597",
+      "question": "For the paper \"Spotting Rumors via Novelty Detection\": What is their evaluation metric?",
+      "kind": "fact",
+      "answer_points": [
+        "accuracy to evaluate effectiveness; Detection Error Trade-off (DET) curves, which show the trade-off between miss and false alarm probability; throughput per second"
+      ],
+      "evidence": [
+        {
+          "sha256": "8e127571bd37841c9cea4556d1a7b47ee9b8802e04abb45dae60036df5415931",
+          "page": 5,
+          "anchor": "DET) curves, which show the trade-off between miss and false alarm"
+        }
+      ]
+    },
+    {
+      "id": "1f2952cd1dc0c891",
+      "question": "For the paper \"Neural Machine Translation with Imbalanced Classes\": Which vocabulary size was the better performer?",
+      "kind": "fact",
+      "answer_points": [
+        "Source BPE vocabulary size is 32000; target BPE vocabulary size is 8000."
+      ],
+      "evidence": [
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 6,
+          "anchor": "Table 2: BLEU scores from German-English (De-En) and English-German"
+        }
+      ]
+    },
+    {
+      "id": "9925e7d8757e8fd7",
+      "question": "For the paper \"Relative contributions of Shakespeare and Fletcher in Henry VIII: An Analysis Based on Most Frequent Words and Most Frequent Rhythmic Patterns\": What are the modifications by Thomas Merriam?",
+      "kind": "fact",
+      "answer_points": [
+        "Thomas Merriam proposed a modification to Spedding’s original attribution concerning re-attribution of several parts of supposedly Fletcher’s scenes back to Shakespeare and vice versa."
+      ],
+      "evidence": [
+        {
+          "sha256": "32e6c8f61b11a412a246742cd11de1f6a60a6e331f53e3ac42f1ac6ef5fd12e0",
+          "page": 2,
+          "anchor": "More recent articles usually fall in the last mentioned category and attribute"
+        }
+      ]
+    },
+    {
+      "id": "8e26c471ca0ee1b9",
+      "question": "For the paper \"Character n-gram Embeddings to Improve RNN Language Models\": How do they combine ordinary word embeddings and ones constructed from character n-grams?",
+      "kind": "fact",
+      "answer_points": [
+        "They use a sum of charn-MS-vec and the standard word embedding as an input of an RNN"
+      ],
+      "evidence": [
+        {
+          "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+          "page": 2,
+          "anchor": "our proposed method regards the sum of char3- MS-vec and the"
+        }
+      ]
+    },
+    {
+      "id": "a28c73a6a8c46a43",
+      "question": "For the paper \"Character n-gram Embeddings to Improve RNN Language Models\": Which dataset do they evaluate on for headline generation?",
+      "kind": "fact",
+      "answer_points": [
+        "English Gigaword corpus"
+      ],
+      "evidence": [
+        {
+          "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+          "page": 6,
+          "anchor": "contains about 3.8M sentence-headline pairs. For evaluation, we exclude the"
+        }
+      ]
+    },
+    {
+      "id": "6d55e377335815b7",
+      "question": "For the paper \"Efficient Transfer Learning Schemes for Personalized Language Modeling using Recurrent Neural Network\": Which similarity metrics are used for quantitative analysis?",
+      "kind": "fact",
+      "answer_points": [
+        "cross entropy"
+      ],
+      "evidence": [
+        {
+          "sha256": "2570924a56f511bbce18f0a7363b1cc73e5a7b921ceebb64fdb8e2f99356f25b",
+          "page": 5,
+          "anchor": "output of “scheme 1” to “scheme 3” model and that of the"
+        }
+      ]
+    },
+    {
+      "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": How authors evaluate datasets using models trained on different datasets? For the paper \"Neural Machine Translation with Imbalanced Classes\": What datasets do they look at?",
+      "answer_points": [
+        "First paper:  The two models are trained with three mentioned datasets, then validated on  subset for each dataset and evaluated using BLEU, ROUGE and CIDEr measures.",
+        "Second paper: Europarl v9; NewsTest2013 ; NewsTest2014"
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 9,
+          "anchor": "summarize experimental results of Pytorch-tutorial, NIC - Show and Tell models. The"
+        },
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 8,
+          "anchor": "To evaluate our dataset, we use metrics proposed by most authors in"
+        },
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 4,
+          "anchor": "data set for training German (De) and English (En) languages. We use"
+        }
+      ]
+    },
+    {
+      "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\": Do they analyze features which help indicate socioeconomic status? For the paper \"Common-Knowledge Concept Recognition for SEVA\": How big is constructed dataset?",
+      "answer_points": [
+        "First paper: no",
+        "Second paper: 3700 sentences"
+      ],
+      "evidence": [
+        {
+          "sha256": "0615d0e9f9c9d48659a5d78bc2f44934e35c54a36125c9816faab48c1c7ef3f6",
+          "page": 6,
+          "anchor": "were in terms of the SES of users we associated to each"
+        },
+        {
+          "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+          "page": 3,
+          "anchor": "Using python tools such as PyPDF2, NLTK, and RegEx we build a"
+        }
+      ]
+    },
+    {
+      "id": "63eda2af88c35a50",
+      "question": "For the paper \"Multimodal Attribute Extraction\": Do they consider semi-structured webpages?",
+      "kind": "fact",
+      "answer_points": [
+        "no"
+      ],
+      "evidence": [
+        {
+          "sha256": "a96a1c69d7329cb9c76fefc28c14123e1acc9e1048735b079b2ee9d122b13d3f",
+          "page": 1,
+          "anchor": "In order to support research on this task, we release the Multimodal"
+        }
+      ]
+    },
+    {
+      "id": "3a40559e5a3c2a87",
+      "question": "For the paper \"Generating Black-Box Adversarial Examples for Text Classifiers Using a Deep Reinforced Model\": What is success rate of fooling tested models in experiments?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Authors best attacking model resulted in dip in the accuracy of CNN-Word (IMDB) by 79.43% and CNN-Char (AG's News) model by 72.16%"
+      ],
+      "evidence": [
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 12,
+          "anchor": "demonstrates the capability of our model. Without the reinforcement learning objective, the"
+        },
+        {
+          "sha256": "657f92a5ac662f1acd6e212c4cdfaaa7f10a0f4360fda9bcf795508ca096e508",
+          "page": 12,
+          "anchor": "Table 2. Left: Performance of our AEG model on IMDB and AG"
+        }
+      ]
+    },
+    {
+      "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": Which English dataset do they evaluate on? For the paper \"Neural Machine Translation with Imbalanced Classes\": Which vocab sizes did they analyze?",
+      "answer_points": [
+        "First paper: the original MS-COCO English dataset",
+        "Second paper: Word vocabulary sizes: 32000, 64000; BPE vocabulary sizes: 1000, 2000, 4000, 8000, 16000, 32000, 64000; Chars vocabulary sizes: 172, 176."
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 8,
+          "anchor": "We conduct our experiments and do comparisons through three datasets with the"
+        },
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 6,
+          "anchor": "Table 2: BLEU scores from German-English (De-En) and English-German"
+        }
+      ]
+    },
+    {
+      "id": "b39b278aa1cf2f87",
+      "question": "For the paper \"Common-Knowledge Concept Recognition for SEVA\": What pretrained language model is used?",
+      "kind": "fact",
+      "answer_points": [
+        "BERT"
+      ],
+      "evidence": [
+        {
+          "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+          "page": 3,
+          "anchor": "because of its general-purpose nature and usage of contextualized word embeddings"
+        }
+      ]
+    },
+    {
+      "id": "9207f19e65422bdf",
+      "question": "For the paper \"Tweet Acts: A Speech Act Classifier for Twitter\": how many tweets were labeled?",
+      "kind": "fact",
+      "answer_points": [
+        "7,563"
+      ],
+      "evidence": [
+        {
+          "sha256": "868e74426b9f5f99165f5d7f6ee19748675024c7f18481d3c607b724a3eb6cef",
+          "page": 2,
+          "anchor": "We selected two topics for each of the three topic types described"
+        }
+      ]
+    },
+    {
+      "id": "dfaeb8faf04505a4",
+      "question": "For the paper \"Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\": what is the source of their dataset?",
+      "kind": "fact",
+      "answer_points": [
+        "Google News; follow the related tags on Twitter; scan the list of event archives on the Web, such as earthquakes happened in 2017"
+      ],
+      "evidence": [
+        {
+          "sha256": "750a6f5d5a30553a0f9aec6d550fdcfa999377b1a155201df88bb86cc3d10722",
+          "page": 5,
+          "anchor": "News. The second way is to follow the related tags on Twitter"
+        }
+      ]
+    },
+    {
+      "id": "9d98975ab0b75640",
+      "question": "For the paper \"Evaluating Multimodal Representations on Sentence Similarity: vSTS, Visual Semantic Textual Similarity Dataset\": What is the average length of the captions?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "5f1ffaa738fedd5b",
+      "question": "For the paper \"Character n-gram Embeddings to Improve RNN Language Models\": What results do their embeddings obtain on machine translation?",
+      "kind": "synthesis",
+      "answer_points": [
+        "BLEU score of 35.48 on En-Fr, 23.27 on En-De, 34.43 on Fr-En, 28.86 on De-En"
+      ],
+      "evidence": [
+        {
+          "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+          "page": 6,
+          "anchor": "that EncDec+char3-MS-vec outperformed EncDec in all test data. In"
+        },
+        {
+          "sha256": "ba758d565548846c87c4549530057617547943694851fd0dfdf7ccaa8bf7713a",
+          "page": 7,
+          "anchor": "Table 9: BLEU scores on the IWSLT16 dataset. We report the average"
+        }
+      ]
+    },
+    {
+      "id": "347dc2fd6427b39c",
+      "question": "For the paper \"A survey of cross-lingual features for zero-shot cross-lingual semantic parsing\": How many Universal Dependency features are considered?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Look, Read and Enrich - Learning from Scientific Figures and their Captions\": Where do their figure and captions come from? For the paper \"Neural network approach to classifying alarming student responses to online assessment\": what dataset is used?",
+      "answer_points": [
+        "First paper: The Semantic Scholar corpus; Springer Nature's SciGraph",
+        "Second paper: Essays collected from students from American Institutes for Research tests, Synthetic responses from Reddit and Teen Line"
+      ],
+      "evidence": [
+        {
+          "sha256": "91c76ce45ecf37e132ff8dfe0fda7a2e6cdedef4a5db413bbbfc5bf2dc40e96d",
+          "page": 3,
+          "anchor": "3,3M PDFs (the rest were behind paywalls, did not have a"
+        },
+        {
+          "sha256": "91c76ce45ecf37e132ff8dfe0fda7a2e6cdedef4a5db413bbbfc5bf2dc40e96d",
+          "page": 3,
+          "anchor": "a smaller corpus of 80K papers (in addition to the 1M papers"
+        },
+        {
+          "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+          "page": 2,
+          "anchor": "The American Institutes for Research tests up to 1.8 million students"
+        },
+        {
+          "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+          "page": 2,
+          "anchor": "the requirements of being an alert. At the beginning of this program"
+        },
+        {
+          "sha256": "e079df9f069327509a7aec50f416906d276f917514642d5d579cf07f9c56230e",
+          "page": 3,
+          "anchor": "Since the programs inception, we have greatly expanded our collection of training"
+        }
+      ]
+    },
+    {
+      "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"The Rapidly Changing Landscape of Conversational Agents\": What metrics are typically used to compare models? For the paper \"Neural Machine Translation with Imbalanced Classes\": What datasets are used in the paper?",
+      "answer_points": [
+        "First paper: BLeU; perplexity",
+        "Second paper: Europarl v9 parallel data set; NewsTest2013; NewsTest2014"
+      ],
+      "evidence": [
+        {
+          "sha256": "c54d335c1b3d6e7f181661d8643732347f52d2cee8f4d6d22577407c02145456",
+          "page": 2,
+          "anchor": "the way these models are evaluated is something that needs to be"
+        },
+        {
+          "sha256": "e3973f5bd79d8e07ad9287d4324ebcdb335547265f963a983d1dbca19a210d65",
+          "page": 4,
+          "anchor": "data set for training German (De) and English (En) languages. We use"
+        }
+      ]
+    },
+    {
+      "id": "ae1c4f9e33d0cd64",
+      "question": "For the paper \"Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding\": how was the new dataset collected?",
+      "kind": "fact",
+      "answer_points": [
+        "By searching for structured abstracts on PubMed using specific filters."
+      ],
+      "evidence": [
+        {
+          "sha256": "0a12dcfd5aa9f030433eddd9985b9853a1974487c2f5272c5feb1c7065937073",
+          "page": 2,
+          "anchor": "a lemmatization of the abstract section labels in order to cluster similar"
+        }
+      ]
+    },
+    {
+      "id": "23252644c04a043f",
+      "question": "For the paper \"UIT-ViIC: A Dataset for the First Evaluation on Vietnamese Image Captioning\": What are the other two Vietnamese datasets?",
+      "kind": "fact",
+      "answer_points": [
+        "MS-COCO dataset translated to Vietnamese using Google Translate and through human annotation"
+      ],
+      "evidence": [
+        {
+          "sha256": "a5e663e5a319149b141a37fcca27b1218e0c89c2d9020e3a15a2230aa3ccf477",
+          "page": 8,
+          "anchor": "We conduct our experiments and do comparisons through three datasets with the"
+        }
+      ]
+    },
+    {
+      "id": "aa7c5386aedfb13a",
+      "question": "For the paper \"A hybrid text normalization system using multi-head self-attention for mandarin\": What models do they compare to?",
+      "kind": "fact",
+      "answer_points": [
+        "rule-based TN model"
+      ],
+      "evidence": [
+        {
+          "sha256": "12231fd3c324a8387e338210e83977f1c0d50582a2d3c59a71540ae7dd72b1e9",
+          "page": 2,
+          "anchor": "The rule-based TN model can handle the TN task alone and"
+        }
+      ]
+    },
+    {
+      "id": "77c3416578b52994",
+      "question": "For the paper \"Common-Knowledge Concept Recognition for SEVA\": What is the performance of fine tuned model on this dataset?",
+      "kind": "fact",
+      "answer_points": [
+        "F1-score of $0.89$"
+      ],
+      "evidence": [
+        {
+          "sha256": "47c395584a0aa17775adfdf7283204556ff920845197fde35aad2e0f940b9a9a",
+          "page": 3,
+          "anchor": "tuning. The model gives an F1-score of 0.89 for the"
+        }
+      ]
+    },
+    {
+      "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"NRC-Canada at SMM4H Shared Task: Classifying Tweets Mentioning Adverse Drug Reactions and Medication Intake\": what was the size of the datasets? For the paper \"Tweet Acts: A Speech Act Classifier for Twitter\": who labelled the tweets?",
+      "answer_points": [
+        "First paper: 10822, 4845",
+        "Second paper: three undergraduate annotators "
+      ],
+      "evidence": [
+        {
+          "sha256": "01ded43699c37b56c620f51020456c9a65f4fa69ced0997676eb5488aadd989c",
+          "page": 2,
+          "anchor": "Two labeled datasets were provided to the participants: a training set containing"
+        },
+        {
+          "sha256": "868e74426b9f5f99165f5d7f6ee19748675024c7f18481d3c607b724a3eb6cef",
+          "page": 2,
+          "anchor": "We selected two topics for each of the three topic types described"
+        }
+      ]
+    },
+    {
+      "id": "c4c06f36454fbfdc",
+      "question": "For the paper \"A survey of cross-lingual features for zero-shot cross-lingual semantic parsing\": What is the performance for the three languages tested?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Best authors achieved (different models) in terms of F1 score is:\nGerman - 0.6446\nItalian - 0.6999\nDutch - 0.6057"
+      ],
+      "evidence": [
+        {
+          "sha256": "c15596e77bfb09e6bfb3829adbe54611936c8a657ae302b9212d656cbfdb77b7",
+          "page": 3,
+          "anchor": "lingual models in German, Italian and Dutch. We summarize the results as"
+        },
+        {
+          "sha256": "c15596e77bfb09e6bfb3829adbe54611936c8a657ae302b9212d656cbfdb77b7",
+          "page": 4,
+          "anchor": "Table 1: Results of zero-shot cross-lingual semantic parsing for models"
+        }
+      ]
+    }
+  ]
+}

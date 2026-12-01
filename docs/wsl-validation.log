@@ -1,0 +1,109 @@
+Downloading cpython-3.11.16-linux-x86_64-gnu (download) (29.4MiB)
+ Downloaded cpython-3.11.16-linux-x86_64-gnu (download)
+Installed Python 3.11.16 in 3m 17s
+ + cpython-3.11.16-linux-x86_64-gnu (python3.11)
+warning: `<WSL_HOME>/.local/bin` is not on your PATH. To use installed Python executables, run `export PATH="<WSL_HOME>/.local/bin:$PATH"` or `uv python update-shell`.
+Using CPython 3.11.16
+Creating virtual environment at: <WSL_HOME>/.local/share/scholaragent/venv
+Resolved 114 packages in 3ms
+   Building scholaragent @ file:///mnt/d/%E7%AE%80%E5%8E%86%E9%A1%B9%E7%9B%AE/RAG/ScholarAgent
+Downloading numpy (16.1MiB)
+Downloading pygments (1.2MiB)
+Downloading zstandard (5.3MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pandas (11.8MiB)
+Downloading faiss-cpu (18.6MiB)
+Downloading pydeck (10.9MiB)
+Downloading pillow (6.8MiB)
+Downloading pymupdf (24.6MiB)
+Downloading streamlit (10.7MiB)
+Downloading pyarrow (52.5MiB)
+ Downloaded pygments
+      Built scholaragent @ file:///mnt/d/%E7%AE%80%E5%8E%86%E9%A1%B9%E7%9B%AE/RAG/ScholarAgent
+ Downloaded pydantic-core
+ Downloaded zstandard
+ Downloaded pillow
+ Downloaded streamlit
+ Downloaded pydeck
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded faiss-cpu
+ Downloaded pymupdf
+ Downloaded pyarrow
+Prepared 74 packages in 21m 11s
+Installed 74 packages in 429ms
+ + altair==6.3.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + defusedxml==0.7.1
+ + distro==1.9.0
+ + faiss-cpu==1.16.0
+ + fastapi==0.165.0
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpcore2==2.16.2
+ + httpx==0.29.0
+ + httpx2==2.16.2
+ + idna==3.20
+ + iniconfig==2.3.1
+ + itsdangerous==2.2.0
+ + jinja2==3.1.6
+ + jsonpatch==1.48
+ + jsonpointer==3.12
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + langchain-core==1.8.5
+ + langchain-protocol==0.0.22
+ + langgraph==1.2.24
+ + langgraph-checkpoint==4.3.2
+ + langgraph-prebuilt==1.1.3
+ + langgraph-sdk==0.4.14
+ + langsmith==0.16.3
+ + markupsafe==3.0.4
+ + narwhals==2.29.0
+ + numpy==2.4.6
+ + opentelemetry-api==1.45.2
+ + orjson==3.13.0
+ + ormsgpack==1.13.1
+ + packaging==26.4
+ + pandas==3.1.1
+ + pillow==13.0.0
+ + pluggy==1.7.0
+ + protobuf==7.36.2
+ + pyarrow==26.0.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydeck==0.9.3
+ + pygments==2.21.0
+ + pymupdf==1.28.2
+ + pytest==9.2.0
+ + python-dateutil==4.0.0
+ + python-multipart==0.0.34
+ + pyyaml==6.0.4
+ + rank-bm25==0.2.2
+ + referencing==0.37.0
+ + requests==2.34.2
+ + requests-toolbelt==1.0.0
+ + rpds-py==2026.9.1
+ + scholaragent==0.1.0 (from file:///mnt/d/%E7%AE%80%E5%8E%86%E9%A1%B9%E7%9B%AE/RAG/ScholarAgent)
+ + sniffio==1.3.1
+ + starlette==1.10.0
+ + streamlit==1.67.0
+ + tenacity==9.2.1
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uuid-utils==0.20.0
+ + uvicorn==0.55.0
+ + watchdog==7.1.1
+ + websockets==17.4
+ + xxhash==4.1.0
+ + zstandard==0.25.0
+scripts/bootstrap_wsl.sh: line 20: .11: command not found

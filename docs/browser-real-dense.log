@@ -1,0 +1,69 @@
+Traceback (most recent call last):
+  File "<PROJECT>\scripts\browser_demo.py", line 28, in <module>
+    expect(page.get_by_text(args.mode_label, exact=True)).to_be_visible()
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\sync_api\_generated.py", line 14844, in to_be_visible
+    self._sync(
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\assertions.py", line 869, in to_be_visible
+    await self._expect_impl(
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\assertions.py", line 122, in _expect_impl
+    _record_soft_or_raise(
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" get_by_text("真实运行", exact=True) with timeout 5000ms
+  - waiting for get_by_text("真实运行", exact=True)
+
+Aria snapshot:
+- link "Skip to main content":
+  - /url: "#stMain"
+- banner:
+  - button "Deploy"
+  - button "Main menu"
+- main:
+  - heading "ScholarAgent" [level=1]:
+    - text: ScholarAgent
+    - link "Link to heading":
+      - /url: "#scholar-agent"
+  - alert:
+    - paragraph: 无法连接本地服务，请检查 FastAPI 是否已启动。
+  - radiogroup "工作区":
+    - radio "研究" [checked]:
+      - paragraph: 研究
+    - radio "文献库":
+      - paragraph: 文献库
+    - radio "实验对照":
+      - paragraph: 实验对照
+  - textbox "研究问题":
+    - /placeholder: 例如：原始 RAG 论文的两种生成方式在检索依赖上有何区别？
+  - button "开始研究" [disabled]:
+    - paragraph: 开始研究
+  - heading "运行配置" [level=3]:
+    - text: 运行配置
+    - link "Link to heading":
+      - /url: "#e4beabeb"
+  - group:
+    - combobox "检索策略": 自适应 Agent RAG
+    - button "Open"
+  - spinbutton "最大检索轮数": "3"
+  - button "Decrement"
+  - button "Increment"
+  - switch "允许搜索 arXiv"
+  - paragraph: 允许搜索 arXiv
+  - group:
+    - paragraph: 模型与预算
+  - tablist:
+    - tab "研究报告" [selected]:
+      - paragraph: 研究报告
+    - tab "检索与证据":
+      - paragraph: 检索与证据
+    - tab "执行轨迹":
+      - paragraph: 执行轨迹
+  - tabpanel "研究报告":
+    - status:
+      - paragraph: 提交研究问题后，带来源的报告会显示在这里。

@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<PROJECT>\scripts\browser_demo.py", line 36, in <module>
+    page.get_by_text("自适应 Agent RAG", exact=True).click()
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\sync_api\_generated.py", line 11045, in click
+    self._sync(
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\locator.py", line 222, in click
+    return await self._frame.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\frame.py", line 587, in click
+    return await self._channel.click(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>\.uv-cache\archive-v0\4YqjbCkY8I5LWrfu\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("自适应 Agent RAG", exact=True)
+

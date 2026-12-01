@@ -1,0 +1,35 @@
+test 1/27: 1711.11118 2 aligned, 5 unanswerable total
+test 2/27: 1911.04128 2 aligned, 7 unanswerable total
+test 3/27: 1809.03695 3 aligned, 9 unanswerable total
+test 4/27: 1709.04491 2 aligned, 11 unanswerable total
+test 5/27: 1911.05652 3 aligned, 12 unanswerable total
+test 6/27: 1908.10461 2 aligned, 13 unanswerable total
+test 7/27: 1906.05506 4 aligned, 14 unanswerable total
+test 8/27: 2001.11316 2 aligned, 15 unanswerable total
+test 9/27: 1710.11027 3 aligned, 16 unanswerable total
+test 10/27: 1909.06708 2 aligned, 17 unanswerable total
+test 11/27: 1809.08935 4 aligned, 18 unanswerable total
+test 12/27: 1908.08917 4 aligned, 19 unanswerable total
+test 13/27: 1911.06815 3 aligned, 20 unanswerable total
+test 14/27: 1812.00382 3 aligned, 21 unanswerable total
+test 15/27: 1706.02427 3 aligned, 22 unanswerable total
+test 16/27: 1910.09387 2 aligned, 23 unanswerable total
+test 17/27: 1612.09535 2 aligned, 24 unanswerable total
+test 18/27: 1908.05925 3 aligned, 25 unanswerable total
+test 19/27: 1905.00472 2 aligned, 26 unanswerable total
+test 20/27: 1802.09059 3 aligned, 27 unanswerable total
+test 21/27: 2003.03728 2 aligned, 28 unanswerable total
+test 22/27: 1609.02075 2 aligned, 29 unanswerable total
+test 23/27: 1902.10246 2 aligned, 30 unanswerable total
+test 24/27: 1912.11585 2 aligned, 31 unanswerable total
+test 25/27: 1908.07721 2 aligned, 32 unanswerable total
+test 26/27: 1610.07149 2 aligned, 33 unanswerable total
+test 27/27: 2003.03131 2 aligned, 34 unanswerable total
+Traceback (most recent call last):
+  File "<PROJECT>\scripts\prepare_qasper.py", line 201, in <module>
+    parser.add_argument("--source", type=Path, default=Path("workspace/public"))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT>\scripts\prepare_qasper.py", line 184, in prepare
+    eligible.sort(key=lambda q: q["kind"] != "synthesis")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Did not meet prespecified dataset sizes for test

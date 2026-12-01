@@ -1,0 +1,75 @@
+Preparing the real dev index for 9 pinned PDFs.
+Preparing the real test index for 27 pinned PDFs.
+Waiting for the pinned, validated BGE weight file.
+Indexing 9 pinned PDFs for dev
+Comparing five retrieval strategies on dev, mode=real, 5 runs.
+1/5 dense 07b70b2b799b9efa: round_limit
+2/5 rerank 07b70b2b799b9efa: round_limit
+3/5 hybrid 07b70b2b799b9efa: round_limit
+4/5 adaptive 07b70b2b799b9efa: round_limit
+5/5 fixed 07b70b2b799b9efa: round_limit
+Five-strategy development pilot completed. Inputs frozen. Starting 400 formal runs.
+Indexing 27 pinned PDFs for test
+Comparing five retrieval strategies on test, mode=real, 400 runs.
+1/400 dense 73760a45b23b2ec0: round_limit
+2/400 dense b012df09fa2a3d6b: round_limit
+3/400 hybrid dfaeb8faf04505a4: round_limit
+4/400 hybrid 573b8b1ad919d3fd: round_limit
+5/400 rerank paired-79885526713cc16e-11c4071d9d7efeed: round_limit
+6/400 fixed a28c73a6a8c46a43: round_limit
+7/400 fixed paired-cd82bdaa0c94330f-23fe8431058f2a7b: round_limit
+8/400 dense 9d98975ab0b75640: round_limit
+9/400 fixed paired-0d3193d17c0a4edc-76ae794ced3b5ae5: round_limit
+10/400 adaptive 63eda2af88c35a50: round_limit
+11/400 hybrid bbc6d0402cae1608: round_limit
+12/400 adaptive 64f7337970e8d198: evidence_sufficient
+13/400 rerank paired-2f75b0498cf6a1fc-9aa751aebf6a449d: round_limit
+14/400 adaptive paired-42a4ab4607a9eec4-83db51da819adf6f: round_limit
+15/400 dense 1f2952cd1dc0c891: round_limit
+16/400 adaptive 39d20b396f12f043: round_limit
+17/400 rerank f1e70b63c45ab0fc: round_limit
+18/400 hybrid 9207f19e65422bdf: round_limit
+19/400 hybrid 800fcd8b08d36c52: round_limit
+20/400 hybrid 8e26c471ca0ee1b9: round_limit
+21/400 adaptive c589d83565f528b8: round_limit
+22/400 hybrid 23252644c04a043f: round_limit
+23/400 adaptive 9925e7d8757e8fd7: evidence_sufficient
+24/400 rerank paired-b10388e343868ca8-e5b2eb6a49c16387: round_limit
+25/400 fixed 77c3416578b52994: round_limit
+26/400 fixed 573b8b1ad919d3fd: round_limit
+27/400 dense paired-301a453abaa3bc15-f2dba5bf75967407: round_limit
+28/400 adaptive bbc6d0402cae1608: evidence_sufficient
+29/400 rerank 9207f19e65422bdf: round_limit
+30/400 hybrid fa468c31dd0f9095: round_limit
+31/400 fixed paired-a5df7361ae37b951-de580e43614ee38d: round_limit
+32/400 hybrid 538430077b182001: round_limit
+33/400 hybrid ae1c4f9e33d0cd64: round_limit
+34/400 adaptive 9207f19e65422bdf: round_limit
+35/400 dense 1fa9b63004015307: round_limit
+36/400 rerank 39d20b396f12f043: round_limit
+37/400 adaptive aa7c5386aedfb13a: round_limit
+38/400 hybrid 6d55e377335815b7: round_limit
+39/400 hybrid 73760a45b23b2ec0: round_limit
+40/400 hybrid f2b8a2ed5916d75c: round_limit
+41/400 adaptive ae1c4f9e33d0cd64: evidence_sufficient
+42/400 rerank paired-539f5c27e1a2d240-833d3ae7613500f2: round_limit
+43/400 fixed paired-0dfe43985dea45d9-4748a50c96acb1aa: timeout
+44/400 adaptive d5d4504f41986227: timeout
+45/400 adaptive 2301424672cb7929: timeout
+46/400 fixed b02a6f59270b8c55: timeout
+47/400 rerank 73760a45b23b2ec0: round_limit
+48/400 dense 5154f63c50729b8a: round_limit
+49/400 hybrid 5f1ffaa738fedd5b: round_limit
+50/400 dense 9207f19e65422bdf: round_limit
+51/400 adaptive 4e0df856b39055a9: token_budget
+52/400 hybrid 6575ffec1844e6fd: round_limit
+53/400 dense 7f8fc3c7d59aba80: round_limit
+54/400 hybrid 3a40559e5a3c2a87: round_limit
+55/400 fixed 6575ffec1844e6fd: round_limit
+56/400 hybrid 04796aaa59eeb217: round_limit
+57/400 adaptive f92c344e9b1a9867: token_budget
+58/400 hybrid paired-b10388e343868ca8-e5b2eb6a49c16387: round_limit
+59/400 rerank 2aeabec8a734a6e8: round_limit
+60/400 adaptive paired-0d3193d17c0a4edc-76ae794ced3b5ae5: evidence_sufficient
+61/400 dense f2b8a2ed5916d75c: round_limit
+62/400 fixed b065c2846817f396: round_limit

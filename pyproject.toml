@@ -1,0 +1,38 @@
+[project]
+name = "scholaragent"
+version = "0.1.0"
+description = "Evidence-driven academic research assistant"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "defusedxml>=0.7,<1",
+    "faiss-cpu>=1.10,<2",
+    "fastapi>=0.119,<1",
+    "httpx>=0.28,<1",
+    "langgraph>=1,<2",
+    "numpy>=1.26,<3",
+    "pydantic>=2.11,<3",
+    "pymupdf>=1.26,<2",
+    "python-multipart>=0.0.20,<1",
+    "rank-bm25==0.2.2",
+    "streamlit>=1.48,<2",
+    "uvicorn>=0.35,<1",
+]
+
+[project.optional-dependencies]
+models = ["sentence-transformers>=5,<6", "transformers>=4.55,<5", "torch>=2.6,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+include = ["scholaragent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,45 @@
+{
+  "kind": "provider_smoke",
+  "model": "deepseek-flash",
+  "utc": "2026-11-30T08:49:30.253489+00:00",
+  "question": "What distinguishes RAG-Sequence from RAG-Token in the original RAG paper?",
+  "status": "ok",
+  "prompt_tokens": 424,
+  "completion_tokens": 207,
+  "report": {
+    "claims": [
+      {
+        "text": "In RAG-Sequence, the model uses the same retrieved document to predict each target token, generating the complete sequence from a single document.",
+        "evidence_ids": [
+          "E1"
+        ]
+      },
+      {
+        "text": "In RAG-Token, the model can predict each target token based on a different retrieved document.",
+        "evidence_ids": [
+          "E1"
+        ]
+      },
+      {
+        "text": "RAG-Sequence treats the retrieved document as a single latent variable that is marginalized to obtain the seq2seq probability p(y|x) via a top-K approximation.",
+        "evidence_ids": [
+          "E1"
+        ]
+      },
+      {
+        "text": "Both models treat the retrieved document as a latent variable and marginalize over latent documents in different ways to produce a distribution over generated text.",
+        "evidence_ids": [
+          "E1"
+        ]
+      }
+    ],
+    "limitations": [
+      "The supplied evidence covers only the high-level distinction between the two models; it does not include the formal equations or the full decoding procedures for RAG-Token, so a detailed mathematical comparison cannot be provided from the given text."
+    ]
+  },
+  "evidence": {
+    "page": 3,
+    "id": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233:3:0"
+  },
+  "elapsed_ms": 2656
+}

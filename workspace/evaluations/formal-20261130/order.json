@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "90829d5fde4f5f0f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "8ddf78dbdc6ac964",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c5221bb28e58a4f1",
+    "strategy": "rerank"
+  },
+  {
+    "id": "6575ffec1844e6fd",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c4c06f36454fbfdc",
+    "strategy": "fixed"
+  },
+  {
+    "id": "c5221bb28e58a4f1",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "1fa9b63004015307",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "a28c73a6a8c46a43",
+    "strategy": "dense"
+  },
+  {
+    "id": "b012df09fa2a3d6b",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b065c2846817f396",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "7e7471bc24970c6f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b012df09fa2a3d6b",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c589d83565f528b8",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "8e26c471ca0ee1b9",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+    "strategy": "rerank"
+  },
+  {
+    "id": "9207f19e65422bdf",
+    "strategy": "rerank"
+  },
+  {
+    "id": "ae1c4f9e33d0cd64",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f2b8a2ed5916d75c",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "5154f63c50729b8a",
+    "strategy": "dense"
+  },
+  {
+    "id": "5f1ffaa738fedd5b",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "3a40559e5a3c2a87",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "4130651509403bec",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+    "strategy": "rerank"
+  },
+  {
+    "id": "64f7337970e8d198",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "90829d5fde4f5f0f",
+    "strategy": "dense"
+  },
+  {
+    "id": "3a3c372b6d73995a",
+    "strategy": "dense"
+  },
+  {
+    "id": "7f8fc3c7d59aba80",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3319d56556ae1597",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c589d83565f528b8",
+    "strategy": "dense"
+  },
+  {
+    "id": "9925e7d8757e8fd7",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3a40559e5a3c2a87",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+    "strategy": "dense"
+  },
+  {
+    "id": "85ab5f773b297bcf",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "1fa9b63004015307",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b783ec5cb9ad595d",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+    "strategy": "rerank"
+  },
+  {
+    "id": "6d55e377335815b7",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+    "strategy": "dense"
+  },
+  {
+    "id": "3319d56556ae1597",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "85ab5f773b297bcf",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "fa468c31dd0f9095",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c5221bb28e58a4f1",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b02a6f59270b8c55",
+    "strategy": "rerank"
+  },
+  {
+    "id": "9d98975ab0b75640",
+    "strategy": "rerank"
+  },
+  {
+    "id": "39d20b396f12f043",
+    "strategy": "dense"
+  },
+  {
+    "id": "b39b278aa1cf2f87",
+    "strategy": "dense"
+  },
+  {
+    "id": "1fa9b63004015307",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "753a187c1dd8d963",
+    "strategy": "dense"
+  },
+  {
+    "id": "2aeabec8a734a6e8",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+    "strategy": "dense"
+  },
+  {
+    "id": "573b8b1ad919d3fd",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5db47bbb97282983",
+    "strategy": "fixed"
+  },
+  {
+    "id": "5db47bbb97282983",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f1e70b63c45ab0fc",
+    "strategy": "dense"
+  },
+  {
+    "id": "753a187c1dd8d963",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+    "strategy": "fixed"
+  },
+  {
+    "id": "9925e7d8757e8fd7",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "85ab5f773b297bcf",
+    "strategy": "fixed"
+  },
+  {
+    "id": "7e7471bc24970c6f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "00db191facf903ce",
+    "strategy": "rerank"
+  },
+  {
+    "id": "538430077b182001",
+    "strategy": "dense"
+  },
+  {
+    "id": "538430077b182001",
+    "strategy": "fixed"
+  },
+  {
+    "id": "573b8b1ad919d3fd",
+    "strategy": "rerank"
+  },
+  {
+    "id": "9d98975ab0b75640",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "2301424672cb7929",
+    "strategy": "rerank"
+  },
+  {
+    "id": "f1e70b63c45ab0fc",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b3dc9a35e8c3ed7a",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3319d56556ae1597",
+    "strategy": "rerank"
+  },
+  {
+    "id": "aa7c5386aedfb13a",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "4e0df856b39055a9",
+    "strategy": "dense"
+  },
+  {
+    "id": "f2b8a2ed5916d75c",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f2b8a2ed5916d75c",
+    "strategy": "fixed"
+  },
+  {
+    "id": "fa468c31dd0f9095",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "347dc2fd6427b39c",
+    "strategy": "dense"
+  },
+  {
+    "id": "bbc6d0402cae1608",
+    "strategy": "fixed"
+  },
+  {
+    "id": "9925e7d8757e8fd7",
+    "strategy": "dense"
+  },
+  {
+    "id": "1a6156189297b2fe",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+    "strategy": "fixed"
+  },
+  {
+    "id": "347dc2fd6427b39c",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "7f8fc3c7d59aba80",
+    "strategy": "rerank"
+  },
+  {
+    "id": "aa7c5386aedfb13a",
+    "strategy": "fixed"
+  },
+  {
+    "id": "7e7471bc24970c6f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "04796aaa59eeb217",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5db47bbb97282983",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "39d20b396f12f043",
+    "strategy": "fixed"
+  },
+  {
+    "id": "fa468c31dd0f9095",
+    "strategy": "dense"
+  },
+  {
+    "id": "3dad6b792044018b",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b3dc9a35e8c3ed7a",
+    "strategy": "rerank"
+  },
+  {
+    "id": "90829d5fde4f5f0f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "64f7337970e8d198",
+    "strategy": "dense"
+  },
+  {
+    "id": "b012df09fa2a3d6b",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "c0af44ebd7cd8127",
+    "strategy": "fixed"
+  },
+  {
+    "id": "f2b8a2ed5916d75c",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b065c2846817f396",
+    "strategy": "rerank"
+  },
+  {
+    "id": "7f8fc3c7d59aba80",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f1e70b63c45ab0fc",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "1f2952cd1dc0c891",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "2abcff4fdedf9b17",
+    "strategy": "fixed"
+  },
+  {
+    "id": "63eda2af88c35a50",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c845110efee2f633",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "23252644c04a043f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c01a8b42fd27b0a3",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "4130651509403bec",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c589d83565f528b8",
+    "strategy": "fixed"
+  },
+  {
+    "id": "753a187c1dd8d963",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "d5d4504f41986227",
+    "strategy": "fixed"
+  },
+  {
+    "id": "9d98975ab0b75640",
+    "strategy": "fixed"
+  },
+  {
+    "id": "c845110efee2f633",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "57ee20f494d8ce3f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "4130651509403bec",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+    "strategy": "rerank"
+  },
+  {
+    "id": "07d98dfa88944abd",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "800fcd8b08d36c52",
+    "strategy": "dense"
+  },
+  {
+    "id": "f92c344e9b1a9867",
+    "strategy": "fixed"
+  },
+  {
+    "id": "9925e7d8757e8fd7",
+    "strategy": "rerank"
+  },
+  {
+    "id": "77c3416578b52994",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3fafde90eebc1c00",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3319d56556ae1597",
+    "strategy": "fixed"
+  },
+  {
+    "id": "9207f19e65422bdf",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b783ec5cb9ad595d",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b783ec5cb9ad595d",
+    "strategy": "dense"
+  },
+  {
+    "id": "07d98dfa88944abd",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c589d83565f528b8",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+    "strategy": "dense"
+  },
+  {
+    "id": "5f1ffaa738fedd5b",
+    "strategy": "dense"
+  },
+  {
+    "id": "2abcff4fdedf9b17",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "6d55e377335815b7",
+    "strategy": "dense"
+  },
+  {
+    "id": "5db47bbb97282983",
+    "strategy": "rerank"
+  },
+  {
+    "id": "5154f63c50729b8a",
+    "strategy": "rerank"
+  },
+  {
+    "id": "4e0df856b39055a9",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b065c2846817f396",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5154f63c50729b8a",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "73760a45b23b2ec0",
+    "strategy": "fixed"
+  },
+  {
+    "id": "23252644c04a043f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3fafde90eebc1c00",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "800fcd8b08d36c52",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "77c3416578b52994",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "b012df09fa2a3d6b",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3dad6b792044018b",
+    "strategy": "fixed"
+  },
+  {
+    "id": "04796aaa59eeb217",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+    "strategy": "dense"
+  },
+  {
+    "id": "a28c73a6a8c46a43",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+    "strategy": "rerank"
+  },
+  {
+    "id": "bbc6d0402cae1608",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "1f2952cd1dc0c891",
+    "strategy": "dense"
+  },
+  {
+    "id": "573b8b1ad919d3fd",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+    "strategy": "fixed"
+  },
+  {
+    "id": "538430077b182001",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "39d20b396f12f043",
+    "strategy": "rerank"
+  },
+  {
+    "id": "d5d4504f41986227",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "4e0df856b39055a9",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "9207f19e65422bdf",
+    "strategy": "dense"
+  },
+  {
+    "id": "04796aaa59eeb217",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f92c344e9b1a9867",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c0af44ebd7cd8127",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+    "strategy": "dense"
+  },
+  {
+    "id": "c845110efee2f633",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3fafde90eebc1c00",
+    "strategy": "fixed"
+  },
+  {
+    "id": "1a6156189297b2fe",
+    "strategy": "dense"
+  },
+  {
+    "id": "77c3416578b52994",
+    "strategy": "dense"
+  },
+  {
+    "id": "23252644c04a043f",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b39b278aa1cf2f87",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "04796aaa59eeb217",
+    "strategy": "dense"
+  },
+  {
+    "id": "c4c06f36454fbfdc",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "9d98975ab0b75640",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+    "strategy": "dense"
+  },
+  {
+    "id": "3fafde90eebc1c00",
+    "strategy": "dense"
+  },
+  {
+    "id": "b39b278aa1cf2f87",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "1f2952cd1dc0c891",
+    "strategy": "rerank"
+  },
+  {
+    "id": "a28c73a6a8c46a43",
+    "strategy": "rerank"
+  },
+  {
+    "id": "07d98dfa88944abd",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "3a40559e5a3c2a87",
+    "strategy": "dense"
+  },
+  {
+    "id": "3dad6b792044018b",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "2abcff4fdedf9b17",
+    "strategy": "rerank"
+  },
+  {
+    "id": "8e26c471ca0ee1b9",
+    "strategy": "fixed"
+  },
+  {
+    "id": "73760a45b23b2ec0",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+    "strategy": "fixed"
+  },
+  {
+    "id": "39d20b396f12f043",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f1e70b63c45ab0fc",
+    "strategy": "rerank"
+  },
+  {
+    "id": "77c3416578b52994",
+    "strategy": "fixed"
+  },
+  {
+    "id": "bbc6d0402cae1608",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "fa468c31dd0f9095",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "1fa9b63004015307",
+    "strategy": "dense"
+  },
+  {
+    "id": "b02a6f59270b8c55",
+    "strategy": "fixed"
+  },
+  {
+    "id": "2301424672cb7929",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "f92c344e9b1a9867",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b065c2846817f396",
+    "strategy": "fixed"
+  },
+  {
+    "id": "2aeabec8a734a6e8",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c4c06f36454fbfdc",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b02a6f59270b8c55",
+    "strategy": "dense"
+  },
+  {
+    "id": "57ee20f494d8ce3f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "573b8b1ad919d3fd",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+    "strategy": "fixed"
+  },
+  {
+    "id": "4130651509403bec",
+    "strategy": "dense"
+  },
+  {
+    "id": "538430077b182001",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3a3c372b6d73995a",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "63eda2af88c35a50",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5154f63c50729b8a",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "00db191facf903ce",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5f1ffaa738fedd5b",
+    "strategy": "rerank"
+  },
+  {
+    "id": "2aeabec8a734a6e8",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "dfaeb8faf04505a4",
+    "strategy": "fixed"
+  },
+  {
+    "id": "b02a6f59270b8c55",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "8e26c471ca0ee1b9",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c845110efee2f633",
+    "strategy": "dense"
+  },
+  {
+    "id": "ae1c4f9e33d0cd64",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "23252644c04a043f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "8e26c471ca0ee1b9",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+    "strategy": "dense"
+  },
+  {
+    "id": "dfaeb8faf04505a4",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b02a6f59270b8c55",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "6d55e377335815b7",
+    "strategy": "fixed"
+  },
+  {
+    "id": "5154f63c50729b8a",
+    "strategy": "fixed"
+  },
+  {
+    "id": "347dc2fd6427b39c",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-16edc21a6abc89ee-2974237446d04da3",
+    "strategy": "dense"
+  },
+  {
+    "id": "aa7c5386aedfb13a",
+    "strategy": "dense"
+  },
+  {
+    "id": "b783ec5cb9ad595d",
+    "strategy": "rerank"
+  },
+  {
+    "id": "2aeabec8a734a6e8",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b3dc9a35e8c3ed7a",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "fa468c31dd0f9095",
+    "strategy": "rerank"
+  },
+  {
+    "id": "73760a45b23b2ec0",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c5221bb28e58a4f1",
+    "strategy": "dense"
+  },
+  {
+    "id": "2aeabec8a734a6e8",
+    "strategy": "dense"
+  },
+  {
+    "id": "00db191facf903ce",
+    "strategy": "dense"
+  },
+  {
+    "id": "2301424672cb7929",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+    "strategy": "dense"
+  },
+  {
+    "id": "bbc6d0402cae1608",
+    "strategy": "rerank"
+  },
+  {
+    "id": "2abcff4fdedf9b17",
+    "strategy": "dense"
+  },
+  {
+    "id": "57ee20f494d8ce3f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "800fcd8b08d36c52",
+    "strategy": "rerank"
+  },
+  {
+    "id": "5f1ffaa738fedd5b",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "d5d4504f41986227",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "1a6156189297b2fe",
+    "strategy": "fixed"
+  },
+  {
+    "id": "c5221bb28e58a4f1",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c4c06f36454fbfdc",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "6575ffec1844e6fd",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "63eda2af88c35a50",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c01a8b42fd27b0a3",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "347dc2fd6427b39c",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c845110efee2f633",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3a40559e5a3c2a87",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b065c2846817f396",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c0af44ebd7cd8127",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c4c06f36454fbfdc",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "753a187c1dd8d963",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "dfaeb8faf04505a4",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "04796aaa59eeb217",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3a3c372b6d73995a",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "753a187c1dd8d963",
+    "strategy": "rerank"
+  },
+  {
+    "id": "1a6156189297b2fe",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+    "strategy": "dense"
+  },
+  {
+    "id": "2abcff4fdedf9b17",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "85ab5f773b297bcf",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3fafde90eebc1c00",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-79885526713cc16e-11c4071d9d7efeed",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-8a0e1a298716698a-cc3dd701f3a67461",
+    "strategy": "dense"
+  },
+  {
+    "id": "00db191facf903ce",
+    "strategy": "fixed"
+  },
+  {
+    "id": "ae1c4f9e33d0cd64",
+    "strategy": "rerank"
+  },
+  {
+    "id": "00db191facf903ce",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "6d55e377335815b7",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-9595fdf7b5125167-9465d96a1368299f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "8ddf78dbdc6ac964",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+    "strategy": "fixed"
+  },
+  {
+    "id": "57ee20f494d8ce3f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c589d83565f528b8",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "07d98dfa88944abd",
+    "strategy": "dense"
+  },
+  {
+    "id": "7e7471bc24970c6f",
+    "strategy": "dense"
+  },
+  {
+    "id": "8ddf78dbdc6ac964",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "dfaeb8faf04505a4",
+    "strategy": "dense"
+  },
+  {
+    "id": "800fcd8b08d36c52",
+    "strategy": "fixed"
+  },
+  {
+    "id": "8ddf78dbdc6ac964",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "aa7c5386aedfb13a",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b39b278aa1cf2f87",
+    "strategy": "fixed"
+  },
+  {
+    "id": "347dc2fd6427b39c",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "c0af44ebd7cd8127",
+    "strategy": "rerank"
+  },
+  {
+    "id": "5db47bbb97282983",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c01a8b42fd27b0a3",
+    "strategy": "dense"
+  },
+  {
+    "id": "7f8fc3c7d59aba80",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "4e0df856b39055a9",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-c68946ae2e548ec8-814e945668e2b6f3",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "2301424672cb7929",
+    "strategy": "fixed"
+  },
+  {
+    "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "1fa9b63004015307",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "85ab5f773b297bcf",
+    "strategy": "dense"
+  },
+  {
+    "id": "64f7337970e8d198",
+    "strategy": "rerank"
+  },
+  {
+    "id": "f92c344e9b1a9867",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "b783ec5cb9ad595d",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3a3c372b6d73995a",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3dad6b792044018b",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-cd82bdaa0c94330f-23fe8431058f2a7b",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "b3dc9a35e8c3ed7a",
+    "strategy": "dense"
+  },
+  {
+    "id": "f1e70b63c45ab0fc",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3a3c372b6d73995a",
+    "strategy": "rerank"
+  },
+  {
+    "id": "paired-42a4ab4607a9eec4-83db51da819adf6f",
+    "strategy": "fixed"
+  },
+  {
+    "id": "1f2952cd1dc0c891",
+    "strategy": "fixed"
+  },
+  {
+    "id": "4e0df856b39055a9",
+    "strategy": "rerank"
+  },
+  {
+    "id": "1f2952cd1dc0c891",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "90829d5fde4f5f0f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "7e7471bc24970c6f",
+    "strategy": "rerank"
+  },
+  {
+    "id": "39d20b396f12f043",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "c0af44ebd7cd8127",
+    "strategy": "dense"
+  },
+  {
+    "id": "538430077b182001",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "d5d4504f41986227",
+    "strategy": "dense"
+  },
+  {
+    "id": "3319d56556ae1597",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-8276671a4d4d1fbc-458e5ed506883bfe",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "5f1ffaa738fedd5b",
+    "strategy": "fixed"
+  },
+  {
+    "id": "dfaeb8faf04505a4",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "63eda2af88c35a50",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "64f7337970e8d198",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "800fcd8b08d36c52",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "9925e7d8757e8fd7",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-301a453abaa3bc15-f2dba5bf75967407",
+    "strategy": "dense"
+  },
+  {
+    "id": "aa7c5386aedfb13a",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "6d55e377335815b7",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-539f5c27e1a2d240-833d3ae7613500f2",
+    "strategy": "rerank"
+  },
+  {
+    "id": "73760a45b23b2ec0",
+    "strategy": "rerank"
+  },
+  {
+    "id": "6575ffec1844e6fd",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-b10388e343868ca8-e5b2eb6a49c16387",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "f2b8a2ed5916d75c",
+    "strategy": "dense"
+  },
+  {
+    "id": "64f7337970e8d198",
+    "strategy": "fixed"
+  },
+  {
+    "id": "bbc6d0402cae1608",
+    "strategy": "dense"
+  },
+  {
+    "id": "c01a8b42fd27b0a3",
+    "strategy": "fixed"
+  },
+  {
+    "id": "d5d4504f41986227",
+    "strategy": "rerank"
+  },
+  {
+    "id": "4130651509403bec",
+    "strategy": "rerank"
+  },
+  {
+    "id": "c01a8b42fd27b0a3",
+    "strategy": "rerank"
+  },
+  {
+    "id": "ae1c4f9e33d0cd64",
+    "strategy": "fixed"
+  },
+  {
+    "id": "07d98dfa88944abd",
+    "strategy": "fixed"
+  },
+  {
+    "id": "63eda2af88c35a50",
+    "strategy": "fixed"
+  },
+  {
+    "id": "8e26c471ca0ee1b9",
+    "strategy": "rerank"
+  },
+  {
+    "id": "b3dc9a35e8c3ed7a",
+    "strategy": "fixed"
+  },
+  {
+    "id": "a28c73a6a8c46a43",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-a5df7361ae37b951-de580e43614ee38d",
+    "strategy": "rerank"
+  },
+  {
+    "id": "57ee20f494d8ce3f",
+    "strategy": "dense"
+  },
+  {
+    "id": "b012df09fa2a3d6b",
+    "strategy": "fixed"
+  },
+  {
+    "id": "3a40559e5a3c2a87",
+    "strategy": "rerank"
+  },
+  {
+    "id": "6575ffec1844e6fd",
+    "strategy": "dense"
+  },
+  {
+    "id": "8ddf78dbdc6ac964",
+    "strategy": "dense"
+  },
+  {
+    "id": "b39b278aa1cf2f87",
+    "strategy": "rerank"
+  },
+  {
+    "id": "3dad6b792044018b",
+    "strategy": "dense"
+  },
+  {
+    "id": "2301424672cb7929",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-cdbbba22e62bc940-079e654c97508c52",
+    "strategy": "dense"
+  },
+  {
+    "id": "f92c344e9b1a9867",
+    "strategy": "dense"
+  },
+  {
+    "id": "1a6156189297b2fe",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "573b8b1ad919d3fd",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "9d98975ab0b75640",
+    "strategy": "dense"
+  },
+  {
+    "id": "paired-2f75b0498cf6a1fc-9aa751aebf6a449d",
+    "strategy": "rerank"
+  },
+  {
+    "id": "9207f19e65422bdf",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "23252644c04a043f",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "9207f19e65422bdf",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "ae1c4f9e33d0cd64",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "73760a45b23b2ec0",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "paired-0dfe43985dea45d9-4748a50c96acb1aa",
+    "strategy": "fixed"
+  },
+  {
+    "id": "6575ffec1844e6fd",
+    "strategy": "fixed"
+  },
+  {
+    "id": "7f8fc3c7d59aba80",
+    "strategy": "dense"
+  },
+  {
+    "id": "90829d5fde4f5f0f",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "a28c73a6a8c46a43",
+    "strategy": "adaptive"
+  },
+  {
+    "id": "paired-0d3193d17c0a4edc-76ae794ced3b5ae5",
+    "strategy": "hybrid"
+  },
+  {
+    "id": "77c3416578b52994",
+    "strategy": "adaptive"
+  }
+]

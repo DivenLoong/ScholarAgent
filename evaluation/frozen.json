@@ -1,0 +1,17 @@
+{
+  "config": "93128f7215a34e8d55bf41c90b7cd9887a656342dea4979fd65d471246a8a503",
+  "development": "09a584ebbae5fc5b14db13feb43e174263765f84ff9618f53cb2be0cef1393c4",
+  "test": "4d16b22344cc972c4c516703cd5d1e5ecdbfe7b77ce00db0776de76780a397e0",
+  "dependency_lock": "e5120ef1d16b72374a7bfddbb8c755ad8e544a4d567becdb01bf32ba07d6b5b8",
+  "files": {
+    "scholaragent/__init__.py": "2f4824c6f94f209661c3c5a6c3c1cf31d3dba506fac60d88e826a8a38abe7731",
+    "scholaragent/agent.py": "d60d78af82182e44616dee55085c93361d146dab368b652db9130af621be82d4",
+    "scholaragent/api.py": "a6643237ed0451b58a0936a0462811f8d9a3419208ec1055fe59a3762b7158f5",
+    "scholaragent/evaluate.py": "718e46931f5d560ae9a151b770ea895b06a096639e2cbd4db0fc0ddc5dab8df3",
+    "scholaragent/judge.py": "b4d68c0c433c9df631da906bf89195f9d48491f5269fc70bf57bcefe65f979ac",
+    "scholaragent/kb.py": "fadfdbee9fd69062ed9869545f5918f1c91862d722f9e938e6cc8f634344beed",
+    "scholaragent/runtime.py": "abc896f99d5bccb399f09ec96bf521a055241c2dfc654b7aa9dc14425615706f",
+    "scholaragent/tools.py": "6c52264f895312688ebe4de5716e462530ba3f24dca70712f010ccd036e12a93"
+  },
+  "prompt_version": "scholaragent-v1"
+}

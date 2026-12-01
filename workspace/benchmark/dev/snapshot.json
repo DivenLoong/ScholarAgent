@@ -1,0 +1,502 @@
+{
+  "split": "dev",
+  "documents": [
+    {
+      "file": "papers/1908.05828v1.pdf",
+      "sha256": "e4f96c27168894e6509912ee08f7107f4eb32b13a50209800147e0ec7f492337",
+      "source": "https://arxiv.org/pdf/1908.05828v1",
+      "family": "1908.05828",
+      "title": "Named Entity Recognition for Nepali Language"
+    },
+    {
+      "file": "papers/1712.00991v1.pdf",
+      "sha256": "1022ebce8e2eb2a5ccf9b4f2874c68952043e46b76b0fec6c51db2203a7417ac",
+      "source": "https://arxiv.org/pdf/1712.00991v1",
+      "family": "1712.00991",
+      "title": "Mining Supervisor Evaluation and Peer Feedback in Performance Appraisals"
+    },
+    {
+      "file": "papers/1911.07555v1.pdf",
+      "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+      "source": "https://arxiv.org/pdf/1911.07555v1",
+      "family": "1911.07555",
+      "title": "Short Text Language Identification for Under Resourced Languages"
+    },
+    {
+      "file": "papers/1910.12574v1.pdf",
+      "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+      "source": "https://arxiv.org/pdf/1910.12574v1",
+      "family": "1910.12574",
+      "title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media"
+    },
+    {
+      "file": "papers/2002.01320v1.pdf",
+      "sha256": "fc0ef4b031b53b30287e2a5ca5f0575e31ef01002ab9cd70f4aef8e802917b03",
+      "source": "https://arxiv.org/pdf/2002.01320v1",
+      "family": "2002.01320",
+      "title": "CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus"
+    },
+    {
+      "file": "papers/1901.01010v1.pdf",
+      "sha256": "ae2cbeaee68d6965740fd52ea4ddd142ab5c5e2b416188df01ccb9c5c97565fc",
+      "source": "https://arxiv.org/pdf/1901.01010v1",
+      "family": "1901.01010",
+      "title": "A Joint Model for Multimodal Document Quality Assessment"
+    },
+    {
+      "file": "papers/1809.01541v1.pdf",
+      "sha256": "99d9cbed4fa2be85ec45af5d90c9585192a203837790bf8680bef2a3fe678f4c",
+      "source": "https://arxiv.org/pdf/1809.01541v1",
+      "family": "1809.01541",
+      "title": "Copenhagen at CoNLL--SIGMORPHON 2018: Multilingual Inflection in Context with Explicit Morphosyntactic Decoding"
+    },
+    {
+      "file": "papers/1910.06592v1.pdf",
+      "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+      "source": "https://arxiv.org/pdf/1910.06592v1",
+      "family": "1910.06592",
+      "title": "FacTweet: Profiling Fake News Twitter Accounts"
+    },
+    {
+      "file": "papers/2004.04721v1.pdf",
+      "sha256": "c01c91586f71410410148f7c889fc7ce486e53464ce3fe22310fe8e2f4caacdd",
+      "source": "https://arxiv.org/pdf/2004.04721v1",
+      "family": "2004.04721",
+      "title": "Translation Artifacts in Cross-lingual Transfer Learning"
+    }
+  ],
+  "questions": [
+    {
+      "id": "07b70b2b799b9efa",
+      "question": "For the paper \"A Joint Model for Multimodal Document Quality Assessment\": How large is their data set?",
+      "kind": "synthesis",
+      "answer_points": [
+        "a sample of  29,794 wikipedia articles and 2,794 arXiv papers "
+      ],
+      "evidence": [
+        {
+          "sha256": "ae2cbeaee68d6965740fd52ea4ddd142ab5c5e2b416188df01ccb9c5c97565fc",
+          "page": 4,
+          "anchor": "and test splits based on a ratio of 8:1:1. Details"
+        },
+        {
+          "sha256": "ae2cbeaee68d6965740fd52ea4ddd142ab5c5e2b416188df01ccb9c5c97565fc",
+          "page": 4,
+          "anchor": "FA repository: https://en.wikipedia.org/wiki/ Category:Featured_articles. This resulted"
+        }
+      ]
+    },
+    {
+      "id": "97d0f9a1540a48e0",
+      "question": "For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How are chunks defined?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Chunks is group of tweets from single account that  is consecutive in time - idea is that this group can show secret intention of malicious accounts."
+      ],
+      "evidence": [
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 2,
+          "anchor": "Given a news Twitter account, we read its tweets from the account"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 1,
+          "anchor": "The main obstacle for detecting suspicious Twitter accounts is due to the"
+        }
+      ]
+    },
+    {
+      "id": "paired-5bc1dc6ebcb88fd0-012b8a89aea27485",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"Translation Artifacts in Cross-lingual Transfer Learning\": What are the languages they use in their experiment? For the paper \"Short Text Language Identification for Under Resourced Languages\": What is the approach of previous work?",
+      "answer_points": [
+        "First paper: English\nFrench\nSpanish\nGerman\nGreek\nBulgarian\nRussian\nTurkish\nArabic\nVietnamese\nThai\nChinese\nHindi\nSwahili\nUrdu\nFinnish",
+        "Second paper: 'shallow' naive Bayes; SVM; hierarchical stacked classifiers; bidirectional recurrent neural networks"
+      ],
+      "evidence": [
+        {
+          "sha256": "c01c91586f71410410148f7c889fc7ce486e53464ce3fe22310fe8e2f4caacdd",
+          "page": 4,
+          "anchor": "Table 1: XNLI dev results (acc). BT-XX and MT-XX consistently"
+        },
+        {
+          "sha256": "c01c91586f71410410148f7c889fc7ce486e53464ce3fe22310fe8e2f4caacdd",
+          "page": 4,
+          "anchor": "that the loss of performance when generalizing from original data to machine"
+        },
+        {
+          "sha256": "c01c91586f71410410148f7c889fc7ce486e53464ce3fe22310fe8e2f4caacdd",
+          "page": 6,
+          "anchor": "for ORIG, but is less effective for BT-FI and MT-FI"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "that uses a character level n-gram language model. Multiple papers have"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "classify a piece of text by language group and then by exact"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "The latter is reported to achieve 95.12% in the DSL 2015"
+        }
+      ]
+    },
+    {
+      "id": "71fe5822d9fccb1c",
+      "question": "For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": What baselines do they compare to?",
+      "kind": "synthesis",
+      "answer_points": [
+        "Top-$k$ replies, likes, or re-tweets; FacTweet (tweet-level); LR + All Features (chunk-level); LR + All Features (tweet-level); Tweet2vec; LR + Bag-of-words"
+      ],
+      "evidence": [
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "Baselines. We compare our approach (FacTweet) to the following set of baselines"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "LR + Bag-of-words: We aggregate the tweets of a feed and"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "To represent the tweets, we use the decoded embedding produced by the"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "LR + All Features (tweet-level): We extract all our features from each"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "LR + All Features (chunk-level): We concatenate the features’ vectors of the"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "FacTweet (tweet-level): Similar to the FacTweet approach, but at tweet-level"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "Top-k replies, likes, or re-tweets: Some approaches in rumors detection"
+        }
+      ]
+    },
+    {
+      "id": "e025061e199b121f",
+      "question": "For the paper \"Mining Supervisor Evaluation and Peer Feedback in Performance Appraisals\": What is the average length of the sentences?",
+      "kind": "fact",
+      "answer_points": [
+        "15.5"
+      ],
+      "evidence": [
+        {
+          "sha256": "1022ebce8e2eb2a5ccf9b4f2874c68952043e46b76b0fec6c51db2203a7417ac",
+          "page": 3,
+          "anchor": "In this paper, we used the supervisor assessment and peer feedback text"
+        }
+      ]
+    },
+    {
+      "id": "41b2355766a4260f",
+      "question": "For the paper \"A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\": What are the existing biases?",
+      "kind": "synthesis",
+      "answer_points": [
+        "systematic and substantial racial biases; biases from data collection; rules of annotation"
+      ],
+      "evidence": [
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 3,
+          "anchor": "a two-step method including a continuous bag of words model to"
+        },
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 9,
+          "anchor": "it is clear that many errors are due to biases from data"
+        }
+      ]
+    },
+    {
+      "id": "c8541ff10c4e0c8e",
+      "question": "For the paper \"Short Text Language Identification for Under Resourced Languages\": Which datasets are employed for South African languages LID?",
+      "kind": "synthesis",
+      "answer_points": [
+        "DSL 2015; DSL 2017; JW300 parallel corpus ; NCHLT text corpora"
+      ],
+      "evidence": [
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "The focus of this section is on recently published datasets and LID"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "The DSL datasets, like other LID datasets, consists of text sentences labelled"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "parallel sentences per language pair on average. In South Africa, a multilingual"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 2,
+          "anchor": "is likely a good starting point for a shared LID task dataset"
+        }
+      ]
+    },
+    {
+      "id": "8e12b5c459fa963b",
+      "question": "For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How many layers does their model have?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "307e8ab37b67202f",
+      "question": "For the paper \"Short Text Language Identification for Under Resourced Languages\": Does the paper report the performance of a baseline model on South African languages LID?",
+      "kind": "fact",
+      "answer_points": [
+        "yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 4,
+          "anchor": "Table 2: LID Accuracy Results. The models we executed ourselves are marked"
+        }
+      ]
+    },
+    {
+      "id": "ffde866b1203a015",
+      "question": "For the paper \"CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus\": How big is Augmented LibriSpeech dataset?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "3e88fb3d28593309",
+      "question": "For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": What baselines were used in this work?",
+      "kind": "synthesis",
+      "answer_points": [
+        "LR + Bag-of-words; Tweet2vec; LR + All Features (tweet-level); LR + All Features (chunk-level); FacTweet (tweet-level); Top-$k$ replies, likes, or re-tweets"
+      ],
+      "evidence": [
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "Baselines. We compare our approach (FacTweet) to the following set of baselines"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "LR + Bag-of-words: We aggregate the tweets of a feed and"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "To represent the tweets, we use the decoded embedding produced by the"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "LR + All Features (tweet-level): We extract all our features from each"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "LR + All Features (chunk-level): We concatenate the features’ vectors of the"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "FacTweet (tweet-level): Similar to the FacTweet approach, but at tweet-level"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 5,
+          "anchor": "Top-k replies, likes, or re-tweets: Some approaches in rumors detection"
+        }
+      ]
+    },
+    {
+      "id": "6415f38a06c2f99e",
+      "question": "For the paper \"Short Text Language Identification for Under Resourced Languages\": What are the languages represented in the DSL datasets?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "71a0c4f19be4ce1b",
+      "question": "For the paper \"A Joint Model for Multimodal Document Quality Assessment\": Where do they get their ground truth quality judgments?",
+      "kind": "synthesis",
+      "answer_points": [
+        "quality class labels assigned by the Wikipedia community; a paper is considered to have been accepted (i.e. is positively labeled) if it matches a paper in the DBLP database or is otherwise accepted by any of the following conferences: ACL, EMNLP, NAACL, EACL, TACL, NIPS, ICML, ICLR, or AAAI"
+      ],
+      "evidence": [
+        {
+          "sha256": "ae2cbeaee68d6965740fd52ea4ddd142ab5c5e2b416188df01ccb9c5c97565fc",
+          "page": 4,
+          "anchor": "FA repository: https://en.wikipedia.org/wiki/ Category:Featured_articles. This resulted"
+        },
+        {
+          "sha256": "ae2cbeaee68d6965740fd52ea4ddd142ab5c5e2b416188df01ccb9c5c97565fc",
+          "page": 4,
+          "anchor": "that some of the papers may not have been submitted to one"
+        }
+      ]
+    },
+    {
+      "id": "aa6d956c2860f58f",
+      "question": "For the paper \"Mining Supervisor Evaluation and Peer Feedback in Performance Appraisals\": What evaluation metrics were used for the summarization task?",
+      "kind": "fact",
+      "answer_points": [
+        "ROUGE"
+      ],
+      "evidence": [
+        {
+          "sha256": "1022ebce8e2eb2a5ccf9b4f2874c68952043e46b76b0fec6c51db2203a7417ac",
+          "page": 10,
+          "anchor": "We considered a dataset of 100 employees, where for each employee multiple"
+        }
+      ]
+    },
+    {
+      "id": "paired-29923a824c98b3ba-2317ca8d475b01f6",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus\": How is the quality of the data empirically evaluated? For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How is a \"chunk of posts\" defined in this work?",
+      "answer_points": [
+        "First paper: computed sentence-level BLEU; We manually inspected examples where the source transcript was identical to the translation; measured the perplexity of the translations; computed the ratio of English characters in the translations; calculate similarity scores between transcripts and translations",
+        "Second paper: chunk consists of a sorted sequence of tweets labeled by the label of its corresponding account"
+      ],
+      "evidence": [
+        {
+          "sha256": "fc0ef4b031b53b30287e2a5ca5f0575e31ef01002ab9cd70f4aef8e802917b03",
+          "page": 2,
+          "anchor": "and sent back to the translators when needed. 2) We manually inspected"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 1,
+          "anchor": "The main obstacle for detecting suspicious Twitter accounts is due to the"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 2,
+          "anchor": "Given a news Twitter account, we read its tweets from the account"
+        }
+      ]
+    },
+    {
+      "id": "afb77b11da41cd0e",
+      "question": "For the paper \"A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\": What new fine-tuning methods are presented?",
+      "kind": "synthesis",
+      "answer_points": [
+        "BERT based fine-tuning; Insert nonlinear layers; Insert Bi-LSTM layer; Insert CNN layer"
+      ],
+      "evidence": [
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 5,
+          "anchor": "very few changes are applied to the BERTbase. In this architecture, only"
+        },
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 5,
+          "anchor": "is provided in which instead of using a fully connected network without"
+        },
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 6,
+          "anchor": "3. Insert Bi-LSTM layer: Unlike previous architectures that only use [CLS"
+        },
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 6,
+          "anchor": "the outputs of all transformer encoders are used instead of using the"
+        }
+      ]
+    },
+    {
+      "id": "c9b8d3858c112859",
+      "question": "For the paper \"Copenhagen at CoNLL--SIGMORPHON 2018: Multilingual Inflection in Context with Explicit Morphosyntactic Decoding\": What type of inflections are considered?",
+      "kind": "unanswerable",
+      "answer_points": [],
+      "evidence": []
+    },
+    {
+      "id": "paired-8dc707a0daf7bff6-483a699563efcb88",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"CoVoST: A Diverse Multilingual Speech-To-Text Translation Corpus\": Is Arabic one of the 11 languages in CoVost? For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": Was the approach used in this work to detect fake news fully supervised?",
+      "answer_points": [
+        "First paper: no",
+        "Second paper: yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "fc0ef4b031b53b30287e2a5ca5f0575e31ef01002ab9cd70f4aef8e802917b03",
+          "page": 1,
+          "anchor": "well as those that did not. To build CoVoST, we only use"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 2,
+          "anchor": "Given a news Twitter account, we read its tweets from the account"
+        }
+      ]
+    },
+    {
+      "id": "96a4091f681872e6",
+      "question": "For the paper \"A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\": What biases does their model capture?",
+      "kind": "fact",
+      "answer_points": [
+        "Data annotation biases where tweet containing disrespectful words are annotated as hate or offensive without any presumption about the social context of tweeters"
+      ],
+      "evidence": [
+        {
+          "sha256": "fc73ec892bbc5dc6537b19def622fc020f8a98c22f809a0565b7728f843efeda",
+          "page": 9,
+          "anchor": "it is clear that many errors are due to biases from data"
+        }
+      ]
+    },
+    {
+      "id": "paired-3e1829e96c968cbd-e5c8e9e54e77960c",
+      "kind": "comparison",
+      "question": "Compare the reported findings by answering both parts. For the paper \"FacTweet: Profiling Fake News Twitter Accounts\": How big is the dataset used in this work? For the paper \"Short Text Language Identification for Under Resourced Languages\": Does the algorithm improve on the state-of-the-art methods?",
+      "answer_points": [
+        "First paper: Total dataset size: 171 account (522967 tweets)",
+        "Second paper: yes"
+      ],
+      "evidence": [
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "Data. We build a dataset of Twitter accounts based on two lists"
+        },
+        {
+          "sha256": "3bdf7e026a91e3f3ee74f6cdc506beb257fbbb6b0e9f9eced99f6913a774a31d",
+          "page": 4,
+          "anchor": "Table 1: Statistics on the data with respect to each account type"
+        },
+        {
+          "sha256": "d8fd457ade347864b0839a37876c854c7ac9d188c1e3ac5980bbe2487655baa5",
+          "page": 4,
+          "anchor": "Table 2: LID Accuracy Results. The models we executed ourselves are marked"
+        }
+      ]
+    }
+  ]
+}

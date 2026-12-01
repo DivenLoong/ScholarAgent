@@ -1,0 +1,12 @@
+Indexing 9 pinned PDFs for dev
+Comparing five retrieval strategies on dev, mode=mock, 10 runs.
+1/10 rerank 07b70b2b799b9efa: round_limit
+2/10 rerank 97d0f9a1540a48e0: round_limit
+3/10 adaptive 07b70b2b799b9efa: evidence_sufficient
+4/10 dense 07b70b2b799b9efa: round_limit
+5/10 hybrid 97d0f9a1540a48e0: round_limit
+6/10 adaptive 97d0f9a1540a48e0: evidence_sufficient
+7/10 hybrid 07b70b2b799b9efa: round_limit
+8/10 dense 97d0f9a1540a48e0: round_limit
+9/10 fixed 07b70b2b799b9efa: round_limit
+10/10 fixed 97d0f9a1540a48e0: round_limit

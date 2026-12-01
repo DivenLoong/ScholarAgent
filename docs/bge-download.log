@@ -1,0 +1,85 @@
+Downloading BAAI/bge-reranker-base@2cfc18c9415c912f9d8155881c133215df768a70
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  33%|��������      | 2/6 [00:10<00:20,  5.00s/it]
+Fetching 6 files:  50%|����������     | 3/6 [00:17<00:17,  5.95s/it]
+Fetching 6 files:  67%|��������������   | 4/6 [00:18<00:09,  4.69s/it]
+Fetching 6 files:  83%|������������������ | 5/6 [01:02<00:12, 12.59s/it]
+Fetching 6 files: 100%|��������������������| 6/6 [13:00<00:00, 130.11s/it]
+Fetching 6 files: 100%|��������������������| 6/6 [13:00<00:00, 130.11s/it]
+Traceback (most recent call last):
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 929, in _error_catcher
+    yield
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(219612613 bytes read, 892593527 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\requests\models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 1045, in _raw_read
+    with self._error_catcher():
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\urllib3\response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(219612613 bytes read, 892593527 more expected)', IncompleteRead(219612613 bytes read, 892593527 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\������Ŀ\RAG\ScholarAgent\scripts\download_models.py", line 31, in <module>
+    main()
+  File "D:\������Ŀ\RAG\ScholarAgent\scripts\download_models.py", line 22, in main
+    snapshot_download(
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\tqdm\contrib\concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\tqdm\contrib\concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\���ȶ�\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+  File "D:\������Ŀ\RAG\ScholarAgent\.venv\Lib\site-packages\requests\models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(219612613 bytes read, 892593527 more expected)', IncompleteRead(219612613 bytes read, 892593527 more expected))

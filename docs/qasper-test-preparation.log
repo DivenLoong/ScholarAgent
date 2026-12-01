@@ -1,0 +1,34 @@
+test 1/27: 1805.04558 3 aligned, 0 unanswerable total
+test 2/27: 1809.08899 4 aligned, 0 unanswerable total
+test 3/27: 1901.05389 4 aligned, 0 unanswerable total
+test 4/27: 1909.07873 6 aligned, 0 unanswerable total
+test 5/27: 2003.11687 5 aligned, 0 unanswerable total
+test 6/27: 2003.07459 2 aligned, 0 unanswerable total
+test 7/27: 1803.08419 4 aligned, 0 unanswerable total
+test 8/27: 2002.00175 7 aligned, 0 unanswerable total
+test 9/27: 1805.04833 3 aligned, 0 unanswerable total
+test 10/27: 1605.05156 4 aligned, 0 unanswerable total
+test 11/27: 1711.11118 2 aligned, 5 unanswerable total
+test 12/27: 1708.01065 3 aligned, 5 unanswerable total
+test 13/27: 1911.01214 5 aligned, 5 unanswerable total
+test 14/27: 2004.02334 6 aligned, 5 unanswerable total
+test 15/27: 1906.11085 4 aligned, 5 unanswerable total
+test 16/27: 1801.05617 6 aligned, 5 unanswerable total
+test 17/27: 1701.03578 2 aligned, 5 unanswerable total
+test 18/27: 1611.06322 4 aligned, 5 unanswerable total
+test 19/27: 1909.09070 2 aligned, 5 unanswerable total
+test 20/27: 1908.10001 5 aligned, 5 unanswerable total
+test 21/27: 1905.07562 4 aligned, 5 unanswerable total
+test 22/27: 1707.07568 3 aligned, 5 unanswerable total
+test 23/27: 2004.01820 3 aligned, 5 unanswerable total
+test 24/27: 1703.10152 4 aligned, 5 unanswerable total
+test 25/27: 1911.05652 3 aligned, 6 unanswerable total
+test 26/27: 1908.10461 2 aligned, 7 unanswerable total
+test 27/27: 1803.06745 6 aligned, 7 unanswerable total
+Traceback (most recent call last):
+  File "<PROJECT>\scripts\prepare_qasper.py", line 193, in <module>
+    
+  File "<PROJECT>\scripts\prepare_qasper.py", line 176, in prepare
+    break
+^^^^^^^^^^
+ValueError: Did not meet prespecified dataset sizes for test

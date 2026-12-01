@@ -1,0 +1,12 @@
+.venv/
+.uv-cache/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+.env
+.env.*
+!.env.example
+workspace/
+private/
+docs/demo-*/actual-run.jsonl
+docs/arxiv-smoke.json

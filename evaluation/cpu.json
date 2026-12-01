@@ -1,0 +1,11 @@
+{
+  "model": "deepseek-flash",
+  "device": "cpu",
+  "seed": 20261130,
+  "max_rounds": 3,
+  "time_limit": 120.0,
+  "token_limit": 12000,
+  "depth": 20,
+  "top_k": 8,
+  "jobs": 4
+}
